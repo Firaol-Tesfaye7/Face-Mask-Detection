@@ -1,0 +1,9 @@
+{
+  "epoch": 8,
+  "best_val_loss": 0.17373943328857422,
+  "best_epoch": 5,
+  "since_best": 3,
+  "finished": true,
+  "baseline_val_loss": 0.2325356900691986,
+  "baseline_val_acc": 0.9172222018241882
+}

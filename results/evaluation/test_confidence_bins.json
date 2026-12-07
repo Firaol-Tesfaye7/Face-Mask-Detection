@@ -1,0 +1,31 @@
+{
+  "bins": [
+    {
+      "confidence_range": "0.50-0.70",
+      "n": 33,
+      "correct": 22,
+      "accuracy": 0.6667
+    },
+    {
+      "confidence_range": "0.70-0.90",
+      "n": 43,
+      "correct": 33,
+      "accuracy": 0.7674
+    },
+    {
+      "confidence_range": "0.90-0.99",
+      "n": 116,
+      "correct": 108,
+      "accuracy": 0.931
+    },
+    {
+      "confidence_range": "0.99-1.00",
+      "n": 408,
+      "correct": 405,
+      "accuracy": 0.9926
+    }
+  ],
+  "errors_total": 32,
+  "errors_with_confidence_ge_0.9": 11,
+  "errors_with_confidence_ge_0.99": 3
+}

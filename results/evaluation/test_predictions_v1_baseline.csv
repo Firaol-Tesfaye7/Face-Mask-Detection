@@ -1,0 +1,601 @@
+file,true,predicted,raw_score_P_without_mask,confidence,correct
+dataset/processed/test/with_mask/0323.jpg,with_mask,with_mask,0.000264,0.999736,1
+dataset/processed/test/with_mask/0803.jpg,with_mask,with_mask,0.003556,0.996444,1
+dataset/processed/test/with_mask/0_0_0 copy 11.jpg,with_mask,with_mask,0.023946,0.976054,1
+dataset/processed/test/with_mask/0_0_0 copy 13.jpg,with_mask,with_mask,0.000031,0.999969,1
+dataset/processed/test/with_mask/0_0_0 copy 28.jpg,with_mask,with_mask,0.000301,0.999699,1
+dataset/processed/test/with_mask/0_0_0 copy 29.jpg,with_mask,with_mask,0.000643,0.999357,1
+dataset/processed/test/with_mask/0_0_0 copy 3 2.jpg,with_mask,with_mask,0.004675,0.995325,1
+dataset/processed/test/with_mask/0_0_0 copy 33.jpg,with_mask,with_mask,0.001071,0.998929,1
+dataset/processed/test/with_mask/0_0_0 copy 35.jpg,with_mask,with_mask,0.000120,0.999880,1
+dataset/processed/test/with_mask/0_0_0 copy 40.jpg,with_mask,with_mask,0.177486,0.822514,1
+dataset/processed/test/with_mask/0_0_0 copy 42.jpg,with_mask,with_mask,0.006991,0.993009,1
+dataset/processed/test/with_mask/0_0_0 copy 43.jpg,with_mask,with_mask,0.000455,0.999545,1
+dataset/processed/test/with_mask/0_0_0 copy 62.jpg,with_mask,with_mask,0.000038,0.999962,1
+dataset/processed/test/with_mask/0_0_0 copy 67.jpg,with_mask,with_mask,0.000110,0.999890,1
+dataset/processed/test/with_mask/0_0_0 copy 71.jpg,with_mask,with_mask,0.005162,0.994838,1
+dataset/processed/test/with_mask/0_0_0 copy 81.jpg,with_mask,with_mask,0.000125,0.999875,1
+dataset/processed/test/with_mask/0_0_0 copy 95.jpg,with_mask,with_mask,0.000211,0.999789,1
+dataset/processed/test/with_mask/0_0_0 copy 96.jpg,with_mask,without_mask,0.868453,0.868453,0
+dataset/processed/test/with_mask/0_0_0 copy.png,with_mask,with_mask,0.000149,0.999851,1
+dataset/processed/test/with_mask/0_0_0066ichXly3gbb630i4w6j30u00tzjtk.jpg,with_mask,with_mask,0.000008,0.999992,1
+dataset/processed/test/with_mask/0_0_006ajtxFly1g5eb2vgdh7j30sg0zkgo2.jpg,with_mask,with_mask,0.000215,0.999785,1
+dataset/processed/test/with_mask/0_0_0073OyrFly1gbeb261k8aj30u00u0whj.jpg,with_mask,with_mask,0.000033,0.999967,1
+dataset/processed/test/with_mask/0_0_1 copy 13.jpg,with_mask,with_mask,0.120219,0.879781,1
+dataset/processed/test/with_mask/0_0_1 copy 19.jpg,with_mask,with_mask,0.000134,0.999866,1
+dataset/processed/test/with_mask/0_0_1 copy 22.jpg,with_mask,with_mask,0.174545,0.825455,1
+dataset/processed/test/with_mask/0_0_1 copy 24.jpg,with_mask,with_mask,0.047364,0.952636,1
+dataset/processed/test/with_mask/0_0_1 copy 3.jpg,with_mask,with_mask,0.155758,0.844242,1
+dataset/processed/test/with_mask/0_0_1 copy 37.jpg,with_mask,with_mask,0.002317,0.997683,1
+dataset/processed/test/with_mask/0_0_1 copy 44.jpg,with_mask,with_mask,0.000011,0.999989,1
+dataset/processed/test/with_mask/0_0_1 copy 45.jpg,with_mask,with_mask,0.000024,0.999976,1
+dataset/processed/test/with_mask/0_0_1 copy 5.jpg,with_mask,with_mask,0.000027,0.999973,1
+dataset/processed/test/with_mask/0_0_1 copy 7.jpg,with_mask,with_mask,0.423345,0.576655,1
+dataset/processed/test/with_mask/0_0_11 copy 5.jpg,with_mask,without_mask,0.822505,0.822505,0
+dataset/processed/test/with_mask/0_0_11.jpg,with_mask,with_mask,0.000309,0.999691,1
+dataset/processed/test/with_mask/0_0_13.jpg,with_mask,with_mask,0.000235,0.999765,1
+dataset/processed/test/with_mask/0_0_14 copy 5.jpg,with_mask,with_mask,0.000049,0.999951,1
+dataset/processed/test/with_mask/0_0_15 copy 3.jpg,with_mask,with_mask,0.000123,0.999877,1
+dataset/processed/test/with_mask/0_0_15.jpg,with_mask,with_mask,0.000785,0.999215,1
+dataset/processed/test/with_mask/0_0_16 copy 2.jpg,with_mask,with_mask,0.000010,0.999990,1
+dataset/processed/test/with_mask/0_0_16 copy 4.jpg,with_mask,with_mask,0.000649,0.999351,1
+dataset/processed/test/with_mask/0_0_17 copy 3.jpg,with_mask,with_mask,0.000001,0.999999,1
+dataset/processed/test/with_mask/0_0_17 copy 6.jpg,with_mask,with_mask,0.183016,0.816984,1
+dataset/processed/test/with_mask/0_0_18 copy 12.jpg,with_mask,with_mask,0.001544,0.998456,1
+dataset/processed/test/with_mask/0_0_18.jpg,with_mask,with_mask,0.025436,0.974564,1
+dataset/processed/test/with_mask/0_0_19 copy 2.jpg,with_mask,with_mask,0.011973,0.988027,1
+dataset/processed/test/with_mask/0_0_19 copy 3.jpg,with_mask,with_mask,0.000558,0.999442,1
+dataset/processed/test/with_mask/0_0_19 copy 4.jpg,with_mask,with_mask,0.005328,0.994672,1
+dataset/processed/test/with_mask/0_0_2 copy 17.jpg,with_mask,with_mask,0.315233,0.684767,1
+dataset/processed/test/with_mask/0_0_2 copy 25.jpg,with_mask,with_mask,0.000062,0.999938,1
+dataset/processed/test/with_mask/0_0_2 copy 30.jpg,with_mask,with_mask,0.000046,0.999954,1
+dataset/processed/test/with_mask/0_0_20 copy 5.jpg,with_mask,with_mask,0.000038,0.999962,1
+dataset/processed/test/with_mask/0_0_20.jpg,with_mask,with_mask,0.043748,0.956252,1
+dataset/processed/test/with_mask/0_0_21 copy 2.jpg,with_mask,with_mask,0.007412,0.992588,1
+dataset/processed/test/with_mask/0_0_21 copy 6.jpg,with_mask,with_mask,0.000000,1.000000,1
+dataset/processed/test/with_mask/0_0_21 copy 9.jpg,with_mask,with_mask,0.002089,0.997911,1
+dataset/processed/test/with_mask/0_0_22 copy.jpg,with_mask,with_mask,0.004229,0.995771,1
+dataset/processed/test/with_mask/0_0_23 copy 4.jpg,with_mask,with_mask,0.004625,0.995375,1
+dataset/processed/test/with_mask/0_0_23.jpg,with_mask,with_mask,0.000212,0.999788,1
+dataset/processed/test/with_mask/0_0_25 copy.jpg,with_mask,with_mask,0.000608,0.999392,1
+dataset/processed/test/with_mask/0_0_26 copy 2.jpg,with_mask,with_mask,0.000081,0.999919,1
+dataset/processed/test/with_mask/0_0_28 copy 7.jpg,with_mask,with_mask,0.018461,0.981539,1
+dataset/processed/test/with_mask/0_0_28 copy.jpg,with_mask,with_mask,0.018209,0.981791,1
+dataset/processed/test/with_mask/0_0_3 copy 25.jpg,with_mask,with_mask,0.002405,0.997595,1
+dataset/processed/test/with_mask/0_0_3 copy 31.jpg,with_mask,with_mask,0.000662,0.999338,1
+dataset/processed/test/with_mask/0_0_3 copy 6.jpg,with_mask,with_mask,0.021396,0.978604,1
+dataset/processed/test/with_mask/0_0_30.jpg,with_mask,with_mask,0.002967,0.997033,1
+dataset/processed/test/with_mask/0_0_307ce9cd026c8173a511bb0a9e28c5bc.jpg,with_mask,with_mask,0.000189,0.999811,1
+dataset/processed/test/with_mask/0_0_38.jpg,with_mask,with_mask,0.002027,0.997973,1
+dataset/processed/test/with_mask/0_0_4 copy 20.jpg,with_mask,with_mask,0.000038,0.999962,1
+dataset/processed/test/with_mask/0_0_4 copy 22.jpg,with_mask,with_mask,0.100419,0.899581,1
+dataset/processed/test/with_mask/0_0_4 copy 3.jpg,with_mask,with_mask,0.073203,0.926797,1
+dataset/processed/test/with_mask/0_0_4 copy 32.jpg,with_mask,with_mask,0.033985,0.966015,1
+dataset/processed/test/with_mask/0_0_4 copy 9.jpg,with_mask,with_mask,0.016454,0.983546,1
+dataset/processed/test/with_mask/0_0_41.jpg,with_mask,with_mask,0.066325,0.933675,1
+dataset/processed/test/with_mask/0_0_46fe0b54jw1eysjnlcazwj20dc0hsac0.jpg,with_mask,with_mask,0.000724,0.999276,1
+dataset/processed/test/with_mask/0_0_48f333f1gy1gbskbbuciaj20m80m8wlj.jpg,with_mask,with_mask,0.000807,0.999193,1
+dataset/processed/test/with_mask/0_0_5 copy 10.jpg,with_mask,with_mask,0.000123,0.999877,1
+dataset/processed/test/with_mask/0_0_5 copy 24.jpg,with_mask,with_mask,0.000765,0.999235,1
+dataset/processed/test/with_mask/0_0_55401eefly1gaeuz81rimj21sh2opnpe.jpg,with_mask,with_mask,0.006328,0.993672,1
+dataset/processed/test/with_mask/0_0_57490f54gy1fga7jh5s52j21kw13xdkv.jpg,with_mask,with_mask,0.000039,0.999961,1
+dataset/processed/test/with_mask/0_0_6 copy 13.jpg,with_mask,with_mask,0.000123,0.999877,1
+dataset/processed/test/with_mask/0_0_6 copy 15.jpg,with_mask,with_mask,0.183172,0.816828,1
+dataset/processed/test/with_mask/0_0_6 copy 18.jpg,with_mask,with_mask,0.001665,0.998335,1
+dataset/processed/test/with_mask/0_0_6 copy 2.jpg,with_mask,with_mask,0.002608,0.997392,1
+dataset/processed/test/with_mask/0_0_6 copy 20.jpg,with_mask,with_mask,0.013100,0.986900,1
+dataset/processed/test/with_mask/0_0_6 copy 6.jpg,with_mask,with_mask,0.000382,0.999618,1
+dataset/processed/test/with_mask/0_0_6055_191105090631_1.jpg,with_mask,with_mask,0.004845,0.995155,1
+dataset/processed/test/with_mask/0_0_682b06c1gy1fr21u553j3j215o0rs7pv.jpg,with_mask,with_mask,0.005054,0.994946,1
+dataset/processed/test/with_mask/0_0_7 copy 12.jpg,with_mask,with_mask,0.000179,0.999821,1
+dataset/processed/test/with_mask/0_0_7 copy 13.jpg,with_mask,with_mask,0.023442,0.976558,1
+dataset/processed/test/with_mask/0_0_7 copy 3.jpg,with_mask,with_mask,0.155290,0.844710,1
+dataset/processed/test/with_mask/0_0_7 copy 7.jpg,with_mask,with_mask,0.004281,0.995719,1
+dataset/processed/test/with_mask/0_0_8 copy 14.jpg,with_mask,with_mask,0.000022,0.999978,1
+dataset/processed/test/with_mask/0_0_8 copy 15.jpg,with_mask,with_mask,0.000526,0.999474,1
+dataset/processed/test/with_mask/0_0_8 copy 18.jpg,with_mask,with_mask,0.394086,0.605914,1
+dataset/processed/test/with_mask/0_0_8 copy 2.jpg,with_mask,with_mask,0.000144,0.999856,1
+dataset/processed/test/with_mask/0_0_9 copy 5.jpg,with_mask,with_mask,0.002453,0.997547,1
+dataset/processed/test/with_mask/0_0_ab41fce2gy1fyq9suyy45j223u35sx6p.jpg,with_mask,with_mask,0.032966,0.967034,1
+dataset/processed/test/with_mask/0_0_œ¬‘ÿ.png,with_mask,with_mask,0.008633,0.991367,1
+dataset/processed/test/with_mask/0_0_≈˙◊¢ 2020-02-24 224833.png,with_mask,with_mask,0.000654,0.999346,1
+dataset/processed/test/with_mask/0_0_≈˙◊¢ 2020-02-24 225329.png,with_mask,with_mask,0.001997,0.998003,1
+dataset/processed/test/with_mask/0_1_0.jpeg,with_mask,with_mask,0.350483,0.649517,1
+dataset/processed/test/with_mask/0_1_0.jpg,with_mask,with_mask,0.000662,0.999338,1
+dataset/processed/test/with_mask/0_1_1.jpg,with_mask,with_mask,0.006738,0.993262,1
+dataset/processed/test/with_mask/0_1_19.jpg,with_mask,with_mask,0.000113,0.999887,1
+dataset/processed/test/with_mask/0_1_2 copy 2.jpg,with_mask,with_mask,0.000808,0.999192,1
+dataset/processed/test/with_mask/0_1_20.jpg,with_mask,with_mask,0.086210,0.913790,1
+dataset/processed/test/with_mask/0_1_23.jpg,with_mask,with_mask,0.000399,0.999601,1
+dataset/processed/test/with_mask/0_1_24 copy.jpg,with_mask,without_mask,0.845333,0.845333,0
+dataset/processed/test/with_mask/0_1_48.jpg,with_mask,with_mask,0.287768,0.712232,1
+dataset/processed/test/with_mask/0_1_53.jpg,with_mask,with_mask,0.014595,0.985405,1
+dataset/processed/test/with_mask/0_1_6.jpg,with_mask,with_mask,0.000146,0.999854,1
+dataset/processed/test/with_mask/0_1_7.jpg,with_mask,with_mask,0.019892,0.980108,1
+dataset/processed/test/with_mask/0_1_74b0deabjw1f8hqhmjh63j21kw23u1kx.jpg,with_mask,with_mask,0.000015,0.999985,1
+dataset/processed/test/with_mask/0_1_9.jpg,with_mask,with_mask,0.000233,0.999767,1
+dataset/processed/test/with_mask/0_2_663d85a4jw6dd814u9pyfj.jpg,with_mask,with_mask,0.000071,0.999929,1
+dataset/processed/test/with_mask/0_3_663d85a4jw6dd814u9pyfj.jpg,with_mask,with_mask,0.000006,0.999994,1
+dataset/processed/test/with_mask/100.jpg,with_mask,with_mask,0.113859,0.886141,1
+dataset/processed/test/with_mask/104.jpg,with_mask,with_mask,0.000137,0.999863,1
+dataset/processed/test/with_mask/117.jpg,with_mask,with_mask,0.003369,0.996631,1
+dataset/processed/test/with_mask/123.jpg,with_mask,with_mask,0.001611,0.998389,1
+dataset/processed/test/with_mask/124.jpg,with_mask,with_mask,0.014702,0.985298,1
+dataset/processed/test/with_mask/147.jpg,with_mask,with_mask,0.000642,0.999358,1
+dataset/processed/test/with_mask/15.jpg,with_mask,with_mask,0.012919,0.987081,1
+dataset/processed/test/with_mask/150.jpg,with_mask,with_mask,0.000262,0.999738,1
+dataset/processed/test/with_mask/154.jpg,with_mask,with_mask,0.000051,0.999949,1
+dataset/processed/test/with_mask/1554.png,with_mask,with_mask,0.013135,0.986865,1
+dataset/processed/test/with_mask/159.jpg,with_mask,with_mask,0.000018,0.999982,1
+dataset/processed/test/with_mask/17.jpg,with_mask,with_mask,0.002895,0.997105,1
+dataset/processed/test/with_mask/173.jpg,with_mask,with_mask,0.032952,0.967048,1
+dataset/processed/test/with_mask/179.jpg,with_mask,with_mask,0.195933,0.804067,1
+dataset/processed/test/with_mask/182.jpg,with_mask,with_mask,0.023805,0.976195,1
+dataset/processed/test/with_mask/188.jpg,with_mask,with_mask,0.000432,0.999568,1
+dataset/processed/test/with_mask/189.jpg,with_mask,with_mask,0.000722,0.999278,1
+dataset/processed/test/with_mask/192.jpg,with_mask,with_mask,0.000053,0.999947,1
+dataset/processed/test/with_mask/193.jpg,with_mask,with_mask,0.170425,0.829575,1
+dataset/processed/test/with_mask/194.jpg,with_mask,with_mask,0.000995,0.999005,1
+dataset/processed/test/with_mask/1_0_006jN2otly1gbnx5tibz4j30u01o0gqx.jpg,with_mask,with_mask,0.002067,0.997933,1
+dataset/processed/test/with_mask/1_0_1 copy 11.jpg,with_mask,with_mask,0.002842,0.997158,1
+dataset/processed/test/with_mask/1_0_1 copy 17.jpg,with_mask,with_mask,0.197802,0.802198,1
+dataset/processed/test/with_mask/1_0_1 copy 2.jpg,with_mask,with_mask,0.000026,0.999974,1
+dataset/processed/test/with_mask/1_0_19.jpg,with_mask,without_mask,0.517485,0.517485,0
+dataset/processed/test/with_mask/1_0_2 copy 3.jpg,with_mask,with_mask,0.000815,0.999185,1
+dataset/processed/test/with_mask/1_0_2 copy 8.jpg,with_mask,with_mask,0.000055,0.999945,1
+dataset/processed/test/with_mask/1_0_2 copy 9.jpg,with_mask,with_mask,0.014086,0.985914,1
+dataset/processed/test/with_mask/1_0_20 copy 2.jpg,with_mask,with_mask,0.017633,0.982367,1
+dataset/processed/test/with_mask/1_0_22.jpg,with_mask,with_mask,0.000710,0.999290,1
+dataset/processed/test/with_mask/1_0_24 copy.jpg,with_mask,with_mask,0.000323,0.999677,1
+dataset/processed/test/with_mask/1_0_3 copy 4.jpg,with_mask,with_mask,0.009458,0.990542,1
+dataset/processed/test/with_mask/1_0_3 copy.jpg,with_mask,with_mask,0.016222,0.983778,1
+dataset/processed/test/with_mask/1_0_4 copy 2.jpg,with_mask,with_mask,0.001109,0.998891,1
+dataset/processed/test/with_mask/1_0_9 copy 5.jpg,with_mask,with_mask,0.027933,0.972067,1
+dataset/processed/test/with_mask/1_0_Img256749801.jpg,with_mask,with_mask,0.000052,0.999948,1
+dataset/processed/test/with_mask/1_0_≈˙◊¢ 2020-02-24 224914.png,with_mask,with_mask,0.000607,0.999393,1
+dataset/processed/test/with_mask/1_1_14.jpg,with_mask,with_mask,0.000065,0.999935,1
+dataset/processed/test/with_mask/1_1_15.jpg,with_mask,with_mask,0.001995,0.998005,1
+dataset/processed/test/with_mask/1_1_9.jpg,with_mask,with_mask,0.000129,0.999871,1
+dataset/processed/test/with_mask/203.jpg,with_mask,with_mask,0.000882,0.999118,1
+dataset/processed/test/with_mask/204.png,with_mask,with_mask,0.000070,0.999930,1
+dataset/processed/test/with_mask/206.jpg,with_mask,with_mask,0.059485,0.940515,1
+dataset/processed/test/with_mask/219.jpg,with_mask,with_mask,0.000083,0.999917,1
+dataset/processed/test/with_mask/226.jpg,with_mask,with_mask,0.000034,0.999966,1
+dataset/processed/test/with_mask/228.jpg,with_mask,with_mask,0.007120,0.992880,1
+dataset/processed/test/with_mask/233.jpg,with_mask,with_mask,0.000015,0.999985,1
+dataset/processed/test/with_mask/236.jpg,with_mask,with_mask,0.005959,0.994041,1
+dataset/processed/test/with_mask/237.jpg,with_mask,with_mask,0.014963,0.985037,1
+dataset/processed/test/with_mask/24.jpg,with_mask,with_mask,0.000011,0.999989,1
+dataset/processed/test/with_mask/248.jpg,with_mask,with_mask,0.008706,0.991294,1
+dataset/processed/test/with_mask/256.jpg,with_mask,with_mask,0.000000,1.000000,1
+dataset/processed/test/with_mask/258.jpg,with_mask,with_mask,0.000475,0.999525,1
+dataset/processed/test/with_mask/2580.png,with_mask,with_mask,0.001589,0.998411,1
+dataset/processed/test/with_mask/261.jpg,with_mask,with_mask,0.000240,0.999760,1
+dataset/processed/test/with_mask/266.jpg,with_mask,with_mask,0.015645,0.984355,1
+dataset/processed/test/with_mask/270.jpg,with_mask,without_mask,0.993508,0.993508,0
+dataset/processed/test/with_mask/273.jpg,with_mask,with_mask,0.017912,0.982088,1
+dataset/processed/test/with_mask/276.jpg,with_mask,with_mask,0.000283,0.999717,1
+dataset/processed/test/with_mask/281.jpg,with_mask,with_mask,0.000085,0.999915,1
+dataset/processed/test/with_mask/289.jpg,with_mask,with_mask,0.001379,0.998621,1
+dataset/processed/test/with_mask/299.jpg,with_mask,with_mask,0.000209,0.999791,1
+dataset/processed/test/with_mask/308.jpg,with_mask,with_mask,0.008268,0.991732,1
+dataset/processed/test/with_mask/312.jpg,with_mask,with_mask,0.004330,0.995670,1
+dataset/processed/test/with_mask/314.jpg,with_mask,with_mask,0.001930,0.998070,1
+dataset/processed/test/with_mask/32.jpg,with_mask,with_mask,0.000674,0.999326,1
+dataset/processed/test/with_mask/322.jpg,with_mask,with_mask,0.000010,0.999990,1
+dataset/processed/test/with_mask/323.jpg,with_mask,with_mask,0.001572,0.998428,1
+dataset/processed/test/with_mask/329.jpg,with_mask,with_mask,0.000840,0.999160,1
+dataset/processed/test/with_mask/336.jpg,with_mask,with_mask,0.012900,0.987100,1
+dataset/processed/test/with_mask/338.jpg,with_mask,with_mask,0.026605,0.973395,1
+dataset/processed/test/with_mask/340.jpg,with_mask,with_mask,0.379559,0.620441,1
+dataset/processed/test/with_mask/345.jpg,with_mask,with_mask,0.000117,0.999883,1
+dataset/processed/test/with_mask/45.jpg,with_mask,with_mask,0.000318,0.999682,1
+dataset/processed/test/with_mask/51.png,with_mask,with_mask,0.000001,0.999999,1
+dataset/processed/test/with_mask/53.jpg,with_mask,with_mask,0.005082,0.994918,1
+dataset/processed/test/with_mask/7.png,with_mask,with_mask,0.000375,0.999625,1
+dataset/processed/test/with_mask/71.jpg,with_mask,without_mask,0.788132,0.788132,0
+dataset/processed/test/with_mask/82.jpg,with_mask,with_mask,0.001254,0.998746,1
+dataset/processed/test/with_mask/83.jpg,with_mask,with_mask,0.001993,0.998007,1
+dataset/processed/test/with_mask/86.jpg,with_mask,with_mask,0.000566,0.999434,1
+dataset/processed/test/with_mask/87.jpg,with_mask,with_mask,0.000193,0.999807,1
+dataset/processed/test/with_mask/99.jpg,with_mask,with_mask,0.000568,0.999432,1
+dataset/processed/test/with_mask/Augmented_97_6413107.png,with_mask,with_mask,0.162563,0.837437,1
+dataset/processed/test/with_mask/Mask226.jpeg,with_mask,with_mask,0.002440,0.997560,1
+dataset/processed/test/with_mask/OIP (10).png,with_mask,with_mask,0.165861,0.834139,1
+dataset/processed/test/with_mask/OIP (14).png,with_mask,without_mask,0.553781,0.553781,0
+dataset/processed/test/with_mask/OIP (15).png,with_mask,with_mask,0.001418,0.998582,1
+dataset/processed/test/with_mask/Screenshot (254).png,with_mask,with_mask,0.000591,0.999409,1
+dataset/processed/test/with_mask/Screenshot (255).png,with_mask,with_mask,0.005013,0.994987,1
+dataset/processed/test/with_mask/Screenshot (257).png,with_mask,with_mask,0.152033,0.847967,1
+dataset/processed/test/with_mask/Screenshot (334).png,with_mask,with_mask,0.144014,0.855986,1
+dataset/processed/test/with_mask/Screenshot (354).png,with_mask,with_mask,0.424545,0.575455,1
+dataset/processed/test/with_mask/Screenshot (355).png,with_mask,with_mask,0.006366,0.993634,1
+dataset/processed/test/with_mask/Screenshot (356).png,with_mask,with_mask,0.188541,0.811459,1
+dataset/processed/test/with_mask/Screenshot (358).png,with_mask,with_mask,0.028342,0.971658,1
+dataset/processed/test/with_mask/Screenshot (359).png,with_mask,without_mask,0.868390,0.868390,0
+dataset/processed/test/with_mask/Screenshot (371).png,with_mask,with_mask,0.136854,0.863146,1
+dataset/processed/test/with_mask/Screenshot (372).png,with_mask,with_mask,0.038267,0.961733,1
+dataset/processed/test/with_mask/Screenshot (374).png,with_mask,without_mask,0.554776,0.554776,0
+dataset/processed/test/with_mask/Screenshot (383).png,with_mask,with_mask,0.023195,0.976805,1
+dataset/processed/test/with_mask/Screenshot (384).png,with_mask,with_mask,0.496350,0.503650,1
+dataset/processed/test/with_mask/Screenshot (386).png,with_mask,without_mask,0.744248,0.744248,0
+dataset/processed/test/with_mask/black19.webp,with_mask,with_mask,0.008568,0.991432,1
+dataset/processed/test/with_mask/black2.jpg,with_mask,with_mask,0.031355,0.968645,1
+dataset/processed/test/with_mask/black20.jpg,with_mask,with_mask,0.057017,0.942983,1
+dataset/processed/test/with_mask/black3.jpg_1088Wx1632H,with_mask,with_mask,0.000551,0.999449,1
+dataset/processed/test/with_mask/image_5.png,with_mask,with_mask,0.000003,0.999997,1
+dataset/processed/test/with_mask/with_mask008.jpg,with_mask,without_mask,0.504361,0.504361,0
+dataset/processed/test/with_mask/with_mask014.png,with_mask,with_mask,0.019202,0.980798,1
+dataset/processed/test/with_mask/with_mask016.jpg,with_mask,with_mask,0.014300,0.985700,1
+dataset/processed/test/with_mask/with_mask019.jpg,with_mask,with_mask,0.049571,0.950429,1
+dataset/processed/test/with_mask/with_mask022.jpg,with_mask,with_mask,0.016679,0.983321,1
+dataset/processed/test/with_mask/with_mask023.jpg,with_mask,with_mask,0.438333,0.561667,1
+dataset/processed/test/with_mask/with_mask031.jpg,with_mask,with_mask,0.000080,0.999920,1
+dataset/processed/test/with_mask/with_mask033.jpg,with_mask,with_mask,0.361023,0.638977,1
+dataset/processed/test/with_mask/with_mask035.jpg,with_mask,with_mask,0.419543,0.580457,1
+dataset/processed/test/with_mask/with_mask036.jpg,with_mask,with_mask,0.010491,0.989509,1
+dataset/processed/test/with_mask/with_mask044.jpg,with_mask,with_mask,0.021223,0.978777,1
+dataset/processed/test/with_mask/with_mask045.jpg,with_mask,with_mask,0.022006,0.977994,1
+dataset/processed/test/with_mask/with_mask064.jpg,with_mask,with_mask,0.000840,0.999160,1
+dataset/processed/test/with_mask/with_mask071.jpg,with_mask,with_mask,0.000238,0.999762,1
+dataset/processed/test/with_mask/with_mask075.jpg,with_mask,with_mask,0.060237,0.939763,1
+dataset/processed/test/with_mask/with_mask089.jpg,with_mask,with_mask,0.001649,0.998351,1
+dataset/processed/test/with_mask/with_mask090.jpg,with_mask,with_mask,0.015651,0.984349,1
+dataset/processed/test/with_mask/with_mask097.JPG,with_mask,with_mask,0.002985,0.997015,1
+dataset/processed/test/with_mask/with_mask108.jpg,with_mask,with_mask,0.000081,0.999919,1
+dataset/processed/test/with_mask/with_mask111.jpg,with_mask,with_mask,0.079117,0.920883,1
+dataset/processed/test/with_mask/with_mask131.jpg,with_mask,with_mask,0.002580,0.997420,1
+dataset/processed/test/with_mask/with_mask134.jpg,with_mask,with_mask,0.020000,0.980000,1
+dataset/processed/test/with_mask/with_mask149.jpg,with_mask,with_mask,0.000338,0.999662,1
+dataset/processed/test/with_mask/with_mask165.jpeg,with_mask,with_mask,0.030508,0.969492,1
+dataset/processed/test/with_mask/with_mask167.jpg,with_mask,with_mask,0.000041,0.999959,1
+dataset/processed/test/with_mask/with_mask168.jpg,with_mask,with_mask,0.005510,0.994490,1
+dataset/processed/test/with_mask/with_mask184.jpg,with_mask,with_mask,0.004738,0.995262,1
+dataset/processed/test/with_mask/with_mask189.jpg,with_mask,without_mask,0.668596,0.668596,0
+dataset/processed/test/with_mask/with_mask200.jpg,with_mask,with_mask,0.000504,0.999496,1
+dataset/processed/test/with_mask/with_mask205.jpg,with_mask,with_mask,0.000793,0.999207,1
+dataset/processed/test/with_mask/with_mask214.jpg,with_mask,with_mask,0.008426,0.991574,1
+dataset/processed/test/with_mask/with_mask219.jpg,with_mask,with_mask,0.001121,0.998879,1
+dataset/processed/test/with_mask/with_mask226.jpg,with_mask,without_mask,0.505528,0.505528,0
+dataset/processed/test/with_mask/with_mask249.jpg,with_mask,with_mask,0.056526,0.943474,1
+dataset/processed/test/with_mask/with_mask253.jpg,with_mask,with_mask,0.041287,0.958713,1
+dataset/processed/test/with_mask/with_mask261.jpg,with_mask,with_mask,0.009429,0.990571,1
+dataset/processed/test/with_mask/with_mask273.jpg,with_mask,with_mask,0.034220,0.965780,1
+dataset/processed/test/with_mask/with_mask290.jpg,with_mask,with_mask,0.067979,0.932021,1
+dataset/processed/test/with_mask/with_mask302.jpg,with_mask,with_mask,0.000594,0.999406,1
+dataset/processed/test/with_mask/with_mask305.jpg,with_mask,with_mask,0.018834,0.981166,1
+dataset/processed/test/with_mask/with_mask313.jpg,with_mask,with_mask,0.000064,0.999936,1
+dataset/processed/test/with_mask/with_mask338.jpg,with_mask,with_mask,0.376122,0.623878,1
+dataset/processed/test/with_mask/with_mask342.jpg,with_mask,with_mask,0.002023,0.997977,1
+dataset/processed/test/with_mask/with_mask346.jpg,with_mask,with_mask,0.000262,0.999738,1
+dataset/processed/test/with_mask/with_mask352.jpg,with_mask,with_mask,0.018821,0.981179,1
+dataset/processed/test/with_mask/with_mask354.jpg,with_mask,with_mask,0.030494,0.969506,1
+dataset/processed/test/with_mask/with_mask365.jpg,with_mask,with_mask,0.473289,0.526711,1
+dataset/processed/test/with_mask/with_mask367.jpg,with_mask,with_mask,0.000049,0.999951,1
+dataset/processed/test/with_mask/with_mask370.jpg,with_mask,with_mask,0.175784,0.824216,1
+dataset/processed/test/with_mask/with_mask371.jpg,with_mask,with_mask,0.006025,0.993975,1
+dataset/processed/test/with_mask/with_mask387.jpg,with_mask,with_mask,0.467048,0.532952,1
+dataset/processed/test/with_mask/with_mask392.jpg,with_mask,with_mask,0.002108,0.997892,1
+dataset/processed/test/with_mask/with_mask396.jpg,with_mask,with_mask,0.046128,0.953872,1
+dataset/processed/test/with_mask/with_mask403.jpg,with_mask,without_mask,0.711101,0.711101,0
+dataset/processed/test/with_mask/with_mask430.jpg,with_mask,with_mask,0.073692,0.926308,1
+dataset/processed/test/with_mask/with_mask432.jpg,with_mask,with_mask,0.005322,0.994678,1
+dataset/processed/test/with_mask/with_mask433.png,with_mask,without_mask,0.951961,0.951961,0
+dataset/processed/test/with_mask/with_mask437.jpg,with_mask,with_mask,0.008173,0.991827,1
+dataset/processed/test/with_mask/with_mask439.jpg,with_mask,with_mask,0.003475,0.996525,1
+dataset/processed/test/with_mask/with_mask442.jpg,with_mask,with_mask,0.245365,0.754635,1
+dataset/processed/test/with_mask/with_mask443.jpg,with_mask,with_mask,0.005656,0.994344,1
+dataset/processed/test/with_mask/with_mask454.jpg,with_mask,with_mask,0.000826,0.999174,1
+dataset/processed/test/with_mask/with_mask456.jpg,with_mask,with_mask,0.312157,0.687843,1
+dataset/processed/test/with_mask/with_mask459.jpg,with_mask,with_mask,0.153506,0.846494,1
+dataset/processed/test/with_mask/with_mask494.jpg,with_mask,with_mask,0.000537,0.999463,1
+dataset/processed/test/with_mask/with_mask501.jpg,with_mask,with_mask,0.000481,0.999519,1
+dataset/processed/test/with_mask/with_mask511.jpg,with_mask,with_mask,0.011954,0.988046,1
+dataset/processed/test/with_mask/with_mask512.jpg,with_mask,with_mask,0.013850,0.986150,1
+dataset/processed/test/with_mask/with_mask515.jpg,with_mask,with_mask,0.001023,0.998977,1
+dataset/processed/test/with_mask/with_mask523.jpg,with_mask,with_mask,0.013233,0.986767,1
+dataset/processed/test/with_mask/with_mask559.jpg,with_mask,with_mask,0.000479,0.999521,1
+dataset/processed/test/with_mask/with_mask561.jpg,with_mask,with_mask,0.005520,0.994480,1
+dataset/processed/test/with_mask/with_mask562.jpg,with_mask,with_mask,0.001529,0.998471,1
+dataset/processed/test/with_mask/with_mask569.jpg,with_mask,with_mask,0.009290,0.990710,1
+dataset/processed/test/with_mask/with_mask575.jpg,with_mask,without_mask,0.575851,0.575851,0
+dataset/processed/test/with_mask/with_mask583.jpg,with_mask,with_mask,0.009365,0.990635,1
+dataset/processed/test/with_mask/with_mask586.jpg,with_mask,with_mask,0.004879,0.995121,1
+dataset/processed/test/with_mask/with_mask590.jpg,with_mask,with_mask,0.008917,0.991083,1
+dataset/processed/test/with_mask/with_mask594.jpg,with_mask,with_mask,0.014255,0.985745,1
+dataset/processed/test/with_mask/with_mask597.jpg,with_mask,with_mask,0.068922,0.931078,1
+dataset/processed/test/with_mask/with_mask600.jpg,with_mask,with_mask,0.000499,0.999501,1
+dataset/processed/test/with_mask/with_mask601.jpg,with_mask,with_mask,0.003879,0.996121,1
+dataset/processed/test/with_mask/with_mask611.jpeg,with_mask,with_mask,0.002863,0.997137,1
+dataset/processed/test/with_mask/with_mask620.jpeg,with_mask,with_mask,0.170441,0.829559,1
+dataset/processed/test/with_mask/with_mask621.jpeg,with_mask,with_mask,0.021739,0.978261,1
+dataset/processed/test/with_mask/with_mask622.jpeg,with_mask,with_mask,0.000257,0.999743,1
+dataset/processed/test/with_mask/with_mask626.jpeg,with_mask,with_mask,0.003260,0.996740,1
+dataset/processed/test/with_mask/with_mask631.jpeg,with_mask,with_mask,0.157758,0.842242,1
+dataset/processed/test/with_mask/with_mask634.jpeg,with_mask,with_mask,0.002315,0.997685,1
+dataset/processed/test/with_mask/with_mask643.jpeg,with_mask,with_mask,0.006079,0.993921,1
+dataset/processed/test/with_mask/with_mask650.jpeg,with_mask,with_mask,0.011809,0.988191,1
+dataset/processed/test/with_mask/with_mask656.jpeg,with_mask,with_mask,0.091649,0.908351,1
+dataset/processed/test/with_mask/with_mask_2859.jpg,with_mask,with_mask,0.000028,0.999972,1
+dataset/processed/test/without_mask/0_0_anhu_0062.jpg,without_mask,without_mask,0.998224,0.998224,1
+dataset/processed/test/without_mask/0_0_baobeier_0014.jpg,without_mask,without_mask,0.997987,0.997987,1
+dataset/processed/test/without_mask/0_0_caiguoqing_0146.jpg,without_mask,without_mask,0.999813,0.999813,1
+dataset/processed/test/without_mask/0_0_caiyilin_0029.jpg,without_mask,without_mask,0.998307,0.998307,1
+dataset/processed/test/without_mask/0_0_caizhuoyan_0068.jpg,without_mask,without_mask,0.998970,0.998970,1
+dataset/processed/test/without_mask/0_0_chenglong_0036.jpg,without_mask,without_mask,0.999375,0.999375,1
+dataset/processed/test/without_mask/0_0_chenhuilin_0099.jpg,without_mask,without_mask,0.992450,0.992450,1
+dataset/processed/test/without_mask/0_0_chenhuilin_0114.jpg,without_mask,without_mask,0.999071,0.999071,1
+dataset/processed/test/without_mask/0_0_chenxiang_0006.jpg,without_mask,without_mask,0.999350,0.999350,1
+dataset/processed/test/without_mask/0_0_chenxuedong_0070.jpg,without_mask,without_mask,0.999516,0.999516,1
+dataset/processed/test/without_mask/0_0_chenyao_0027.jpg,without_mask,without_mask,0.868844,0.868844,1
+dataset/processed/test/without_mask/0_0_chenyao_0074.jpg,without_mask,without_mask,0.993037,0.993037,1
+dataset/processed/test/without_mask/0_0_fanshiqi_0092.jpg,without_mask,without_mask,0.976683,0.976683,1
+dataset/processed/test/without_mask/0_0_fanyichen_0063.jpg,without_mask,without_mask,0.997271,0.997271,1
+dataset/processed/test/without_mask/0_0_fanyichen_0091.jpg,without_mask,without_mask,0.998961,0.998961,1
+dataset/processed/test/without_mask/0_0_fanyichen_0099.jpg,without_mask,without_mask,0.991548,0.991548,1
+dataset/processed/test/without_mask/0_0_guanyue_0011.jpg,without_mask,without_mask,0.987019,0.987019,1
+dataset/processed/test/without_mask/0_0_guanyue_0083.jpg,without_mask,without_mask,0.999965,0.999965,1
+dataset/processed/test/without_mask/0_0_hanxue_0062.jpg,without_mask,without_mask,0.999338,0.999338,1
+dataset/processed/test/without_mask/0_0_hanxue_0073.jpg,without_mask,without_mask,0.999829,0.999829,1
+dataset/processed/test/without_mask/0_0_hanxue_0091.jpg,without_mask,without_mask,0.998153,0.998153,1
+dataset/processed/test/without_mask/0_0_huangjinglun_0008.jpg,without_mask,without_mask,0.998416,0.998416,1
+dataset/processed/test/without_mask/0_0_huge_0019.jpg,without_mask,without_mask,0.999700,0.999700,1
+dataset/processed/test/without_mask/0_0_huge_0045.jpg,without_mask,without_mask,0.999983,0.999983,1
+dataset/processed/test/without_mask/0_0_huge_0061.jpg,without_mask,without_mask,0.997782,0.997782,1
+dataset/processed/test/without_mask/0_0_jianailiang_0024.jpg,without_mask,without_mask,0.999485,0.999485,1
+dataset/processed/test/without_mask/0_0_jiayuanyuan_0042.jpg,without_mask,without_mask,0.998418,0.998418,1
+dataset/processed/test/without_mask/0_0_jiayuanyuan_0130.jpg,without_mask,without_mask,0.986465,0.986465,1
+dataset/processed/test/without_mask/0_0_jiayuanyuan_0175.jpg,without_mask,without_mask,0.998138,0.998138,1
+dataset/processed/test/without_mask/0_0_jiayuanyuan_0194.jpg,without_mask,without_mask,0.994341,0.994341,1
+dataset/processed/test/without_mask/0_0_jingbairan_0004.jpg,without_mask,without_mask,0.999599,0.999599,1
+dataset/processed/test/without_mask/0_0_licaihua_0002.jpg,without_mask,without_mask,0.999399,0.999399,1
+dataset/processed/test/without_mask/0_0_lijinming_0048.jpg,without_mask,without_mask,0.999802,0.999802,1
+dataset/processed/test/without_mask/0_0_lijinming_0070.jpg,without_mask,without_mask,0.999951,0.999951,1
+dataset/processed/test/without_mask/0_0_likeqin_0045.jpg,without_mask,without_mask,0.996795,0.996795,1
+dataset/processed/test/without_mask/0_0_liuqianhan_0071.jpg,without_mask,without_mask,0.989790,0.989790,1
+dataset/processed/test/without_mask/0_0_liushishi_0041.jpg,without_mask,without_mask,0.999956,0.999956,1
+dataset/processed/test/without_mask/0_0_liyapeng_0028.jpg,without_mask,without_mask,0.996285,0.996285,1
+dataset/processed/test/without_mask/0_0_lizi_0054.jpg,without_mask,without_mask,0.965774,0.965774,1
+dataset/processed/test/without_mask/0_0_luojin_0173.jpg,without_mask,without_mask,0.998694,0.998694,1
+dataset/processed/test/without_mask/0_0_lvyi_0085.jpg,without_mask,without_mask,0.999751,0.999751,1
+dataset/processed/test/without_mask/0_0_maolinlin_0034.jpg,without_mask,without_mask,0.999767,0.999767,1
+dataset/processed/test/without_mask/0_0_maolinlin_0076.jpg,without_mask,without_mask,0.999559,0.999559,1
+dataset/processed/test/without_mask/0_0_maoxiaotong_0052.jpg,without_mask,without_mask,0.987354,0.987354,1
+dataset/processed/test/without_mask/0_0_maoxiaotong_0055.jpg,without_mask,without_mask,0.999862,0.999862,1
+dataset/processed/test/without_mask/0_0_masu_0005.jpg,without_mask,without_mask,0.999528,0.999528,1
+dataset/processed/test/without_mask/0_0_nieyuan_0170.jpg,without_mask,without_mask,0.999979,0.999979,1
+dataset/processed/test/without_mask/0_0_ouhao_0039.jpg,without_mask,without_mask,0.999933,0.999933,1
+dataset/processed/test/without_mask/0_0_pubajia_0002.jpg,without_mask,without_mask,0.996582,0.996582,1
+dataset/processed/test/without_mask/0_0_qiuze_0122.jpg,without_mask,without_mask,0.998867,0.998867,1
+dataset/processed/test/without_mask/0_0_qiuze_0141.jpg,without_mask,without_mask,0.994812,0.994812,1
+dataset/processed/test/without_mask/0_0_qiwei_0118.jpg,without_mask,without_mask,0.999875,0.999875,1
+dataset/processed/test/without_mask/0_0_qiwei_0235.jpg,without_mask,without_mask,0.998212,0.998212,1
+dataset/processed/test/without_mask/0_0_raowei_0014.jpg,without_mask,without_mask,0.999512,0.999512,1
+dataset/processed/test/without_mask/0_0_shenmengchen_0069.jpg,without_mask,without_mask,0.991651,0.991651,1
+dataset/processed/test/without_mask/0_0_songzuer_0064.jpg,without_mask,without_mask,0.999707,0.999707,1
+dataset/processed/test/without_mask/0_0_songzuer_0086.jpg,without_mask,without_mask,0.984826,0.984826,1
+dataset/processed/test/without_mask/0_0_sunhonglei_0114.jpg,without_mask,without_mask,0.999002,0.999002,1
+dataset/processed/test/without_mask/0_0_tanjing_0031.jpg,without_mask,without_mask,0.999695,0.999695,1
+dataset/processed/test/without_mask/0_0_tanjing_0043.jpg,without_mask,without_mask,0.999693,0.999693,1
+dataset/processed/test/without_mask/0_0_tanjing_0087.jpg,without_mask,without_mask,0.993330,0.993330,1
+dataset/processed/test/without_mask/0_0_tianliang_0033.jpg,without_mask,without_mask,0.991563,0.991563,1
+dataset/processed/test/without_mask/0_0_wangdongcheng_0070.jpg,without_mask,without_mask,0.999105,0.999105,1
+dataset/processed/test/without_mask/0_0_wangdongcheng_0101.jpg,without_mask,without_mask,0.997842,0.997842,1
+dataset/processed/test/without_mask/0_0_wangdongcheng_0110.jpg,without_mask,without_mask,0.999721,0.999721,1
+dataset/processed/test/without_mask/0_0_wanghan_0031.jpg,without_mask,without_mask,0.999761,0.999761,1
+dataset/processed/test/without_mask/0_0_wangruoyi_0114.jpg,without_mask,without_mask,0.996593,0.996593,1
+dataset/processed/test/without_mask/0_0_xiaozhan_0001.jpg,without_mask,without_mask,0.967455,0.967455,1
+dataset/processed/test/without_mask/0_0_xiaozhan_0002.jpg,without_mask,without_mask,0.999412,0.999412,1
+dataset/processed/test/without_mask/0_0_xuhao_0002.jpg,without_mask,with_mask,0.395116,0.604884,0
+dataset/processed/test/without_mask/0_0_xuhao_0015.jpg,without_mask,without_mask,0.999107,0.999107,1
+dataset/processed/test/without_mask/0_0_yangmi_0203.jpg,without_mask,without_mask,0.999889,0.999889,1
+dataset/processed/test/without_mask/0_0_yaochen_0006.jpg,without_mask,without_mask,0.999885,0.999885,1
+dataset/processed/test/without_mask/0_0_yaochen_0079.jpg,without_mask,without_mask,0.999714,0.999714,1
+dataset/processed/test/without_mask/0_0_yingzi_0041.jpg,without_mask,without_mask,0.999746,0.999746,1
+dataset/processed/test/without_mask/0_0_yingzi_0044.jpg,without_mask,without_mask,0.999907,0.999907,1
+dataset/processed/test/without_mask/0_0_yuanshanshan_0028.jpg,without_mask,without_mask,0.990915,0.990915,1
+dataset/processed/test/without_mask/0_0_zhangluyi_0051.jpg,without_mask,without_mask,0.996772,0.996772,1
+dataset/processed/test/without_mask/0_0_zhangrui_0131.jpg,without_mask,without_mask,0.999847,0.999847,1
+dataset/processed/test/without_mask/0_0_zhangshaohan_0061.jpg,without_mask,without_mask,0.999285,0.999285,1
+dataset/processed/test/without_mask/0_0_zhangzhenyue_0032.jpg,without_mask,without_mask,0.999741,0.999741,1
+dataset/processed/test/without_mask/0_0_zhangziyi_0117.jpg,without_mask,without_mask,0.999840,0.999840,1
+dataset/processed/test/without_mask/0_0_zhouxiuna_0014.jpg,without_mask,without_mask,0.985254,0.985254,1
+dataset/processed/test/without_mask/0_0_zhouxiuna_0056.jpg,without_mask,without_mask,0.999937,0.999937,1
+dataset/processed/test/without_mask/1.jpg,without_mask,without_mask,0.998087,0.998087,1
+dataset/processed/test/without_mask/109.jpg,without_mask,with_mask,0.262541,0.737459,0
+dataset/processed/test/without_mask/119.jpg,without_mask,without_mask,0.999282,0.999282,1
+dataset/processed/test/without_mask/127.jpg,without_mask,without_mask,0.999177,0.999177,1
+dataset/processed/test/without_mask/129.jpg,without_mask,without_mask,0.999904,0.999904,1
+dataset/processed/test/without_mask/135.jpg,without_mask,without_mask,0.994009,0.994009,1
+dataset/processed/test/without_mask/143.jpg,without_mask,with_mask,0.044937,0.955063,0
+dataset/processed/test/without_mask/145.jpg,without_mask,without_mask,0.999907,0.999907,1
+dataset/processed/test/without_mask/157.jpg,without_mask,without_mask,0.580666,0.580666,1
+dataset/processed/test/without_mask/170.jpg,without_mask,with_mask,0.426367,0.573633,0
+dataset/processed/test/without_mask/173.jpg,without_mask,with_mask,0.002825,0.997175,0
+dataset/processed/test/without_mask/178.jpg,without_mask,without_mask,0.995530,0.995530,1
+dataset/processed/test/without_mask/181.jpg,without_mask,without_mask,0.969999,0.969999,1
+dataset/processed/test/without_mask/191.jpg,without_mask,without_mask,0.979594,0.979594,1
+dataset/processed/test/without_mask/192.jpg,without_mask,with_mask,0.073461,0.926539,0
+dataset/processed/test/without_mask/1_0_aidai_0007.jpg,without_mask,without_mask,0.999737,0.999737,1
+dataset/processed/test/without_mask/1_0_aidai_0027.jpg,without_mask,without_mask,0.999984,0.999984,1
+dataset/processed/test/without_mask/1_0_aidai_0041.jpg,without_mask,without_mask,0.999933,0.999933,1
+dataset/processed/test/without_mask/1_0_aidai_0058.jpg,without_mask,without_mask,0.999659,0.999659,1
+dataset/processed/test/without_mask/1_0_aidai_0061.jpg,without_mask,without_mask,0.998868,0.998868,1
+dataset/processed/test/without_mask/1_0_aidai_0079.jpg,without_mask,without_mask,0.999989,0.999989,1
+dataset/processed/test/without_mask/1_0_aidai_0086.jpg,without_mask,without_mask,0.874677,0.874677,1
+dataset/processed/test/without_mask/1_0_aidai_0099.jpg,without_mask,without_mask,0.999932,0.999932,1
+dataset/processed/test/without_mask/1_0_aidai_0104.jpg,without_mask,without_mask,0.999990,0.999990,1
+dataset/processed/test/without_mask/1_0_aidai_0109.jpg,without_mask,without_mask,0.999950,0.999950,1
+dataset/processed/test/without_mask/1_0_aidai_0112.jpg,without_mask,without_mask,0.999935,0.999935,1
+dataset/processed/test/without_mask/1_0_aidai_0113.jpg,without_mask,without_mask,0.999948,0.999948,1
+dataset/processed/test/without_mask/1_0_aidai_0115.jpg,without_mask,without_mask,0.996524,0.996524,1
+dataset/processed/test/without_mask/1_0_aidai_0127.jpg,without_mask,without_mask,0.999973,0.999973,1
+dataset/processed/test/without_mask/1_0_aidai_0135.jpg,without_mask,without_mask,0.999705,0.999705,1
+dataset/processed/test/without_mask/1_0_aidai_0175.jpg,without_mask,without_mask,0.999827,0.999827,1
+dataset/processed/test/without_mask/1_0_aidai_0179.jpg,without_mask,without_mask,0.998613,0.998613,1
+dataset/processed/test/without_mask/1_0_aidai_0182.jpg,without_mask,without_mask,0.999989,0.999989,1
+dataset/processed/test/without_mask/1_0_anhu_0051.jpg,without_mask,without_mask,0.999162,0.999162,1
+dataset/processed/test/without_mask/1_0_anhu_0055.jpg,without_mask,without_mask,0.562213,0.562213,1
+dataset/processed/test/without_mask/1_0_anhu_0061.jpg,without_mask,without_mask,0.671655,0.671655,1
+dataset/processed/test/without_mask/1_0_anhu_0078.jpg,without_mask,without_mask,0.999989,0.999989,1
+dataset/processed/test/without_mask/1_0_anhu_0094.jpg,without_mask,without_mask,0.999424,0.999424,1
+dataset/processed/test/without_mask/1_0_anhu_0114.jpg,without_mask,without_mask,0.999412,0.999412,1
+dataset/processed/test/without_mask/1_0_anhu_0115.jpg,without_mask,without_mask,0.992517,0.992517,1
+dataset/processed/test/without_mask/1_0_anhu_0122.jpg,without_mask,without_mask,0.914361,0.914361,1
+dataset/processed/test/without_mask/1_0_anhu_0125.jpg,without_mask,without_mask,0.999971,0.999971,1
+dataset/processed/test/without_mask/1_0_anhu_0127.jpg,without_mask,without_mask,0.999321,0.999321,1
+dataset/processed/test/without_mask/1_0_anhu_0131.jpg,without_mask,without_mask,0.999772,0.999772,1
+dataset/processed/test/without_mask/1_0_anhu_0148.jpg,without_mask,without_mask,0.979927,0.979927,1
+dataset/processed/test/without_mask/1_0_anhu_0149.jpg,without_mask,without_mask,0.999348,0.999348,1
+dataset/processed/test/without_mask/1_0_anhu_0161.jpg,without_mask,with_mask,0.479348,0.520652,0
+dataset/processed/test/without_mask/1_0_anhu_0165.jpg,without_mask,without_mask,0.845450,0.845450,1
+dataset/processed/test/without_mask/1_0_anhu_0170.jpg,without_mask,without_mask,0.998550,0.998550,1
+dataset/processed/test/without_mask/1_0_anhu_0182.jpg,without_mask,without_mask,0.999955,0.999955,1
+dataset/processed/test/without_mask/1_0_anhu_0190.jpg,without_mask,without_mask,0.996426,0.996426,1
+dataset/processed/test/without_mask/1_0_anhu_0192.jpg,without_mask,without_mask,0.999693,0.999693,1
+dataset/processed/test/without_mask/1_0_anhu_0204.jpg,without_mask,without_mask,0.998744,0.998744,1
+dataset/processed/test/without_mask/1_0_anhu_0213.jpg,without_mask,without_mask,0.999947,0.999947,1
+dataset/processed/test/without_mask/1_0_anhu_0219.jpg,without_mask,without_mask,0.999958,0.999958,1
+dataset/processed/test/without_mask/1_0_anhu_0226.jpg,without_mask,without_mask,0.999648,0.999648,1
+dataset/processed/test/without_mask/1_0_anhu_0230.jpg,without_mask,without_mask,0.999089,0.999089,1
+dataset/processed/test/without_mask/1_0_anhu_0231.jpg,without_mask,without_mask,0.999464,0.999464,1
+dataset/processed/test/without_mask/1_0_anhu_0232.jpg,without_mask,without_mask,0.981569,0.981569,1
+dataset/processed/test/without_mask/1_0_anhu_0233.jpg,without_mask,without_mask,0.999885,0.999885,1
+dataset/processed/test/without_mask/1_0_anhu_0238.jpg,without_mask,without_mask,0.999989,0.999989,1
+dataset/processed/test/without_mask/1_0_baibaihe_0057.jpg,without_mask,without_mask,0.999946,0.999946,1
+dataset/processed/test/without_mask/1_0_benxi_0103.jpg,without_mask,without_mask,0.998441,0.998441,1
+dataset/processed/test/without_mask/1_0_benxi_0186.jpg,without_mask,without_mask,0.998713,0.998713,1
+dataset/processed/test/without_mask/1_0_caiguoqing_0009.jpg,without_mask,without_mask,0.997979,0.997979,1
+dataset/processed/test/without_mask/1_0_chenxiang_0027.jpg,without_mask,without_mask,0.999915,0.999915,1
+dataset/processed/test/without_mask/1_0_chenxiang_0032.jpg,without_mask,without_mask,0.998590,0.998590,1
+dataset/processed/test/without_mask/1_0_chenyao_0103.jpg,without_mask,without_mask,0.999595,0.999595,1
+dataset/processed/test/without_mask/1_0_fanshiqi_0097.jpg,without_mask,without_mask,0.981658,0.981658,1
+dataset/processed/test/without_mask/1_0_fanshiqi_0106.jpg,without_mask,without_mask,0.985199,0.985199,1
+dataset/processed/test/without_mask/1_0_fanwei_0006.jpg,without_mask,without_mask,0.637938,0.637938,1
+dataset/processed/test/without_mask/1_0_fanwei_0008.jpg,without_mask,without_mask,0.997604,0.997604,1
+dataset/processed/test/without_mask/1_0_fanyichen_0025.jpg,without_mask,without_mask,0.999962,0.999962,1
+dataset/processed/test/without_mask/1_0_fanyichen_0026.jpg,without_mask,without_mask,0.999995,0.999995,1
+dataset/processed/test/without_mask/1_0_fanyichen_0027.jpg,without_mask,without_mask,0.963164,0.963164,1
+dataset/processed/test/without_mask/1_0_fanyichen_0032.jpg,without_mask,without_mask,0.997045,0.997045,1
+dataset/processed/test/without_mask/1_0_fengjianyu_0129.jpg,without_mask,with_mask,0.304302,0.695698,0
+dataset/processed/test/without_mask/1_0_gulinazha_0052.jpg,without_mask,without_mask,0.999994,0.999994,1
+dataset/processed/test/without_mask/1_0_gulinazha_0053.jpg,without_mask,without_mask,0.995957,0.995957,1
+dataset/processed/test/without_mask/1_0_gulinazha_0059.jpg,without_mask,without_mask,0.978216,0.978216,1
+dataset/processed/test/without_mask/1_0_hanxue_0027.jpg,without_mask,without_mask,0.999997,0.999997,1
+dataset/processed/test/without_mask/1_0_hanxue_0036.jpg,without_mask,without_mask,0.999893,0.999893,1
+dataset/processed/test/without_mask/1_0_jiayuanyuan_0195.jpg,without_mask,without_mask,0.578545,0.578545,1
+dataset/processed/test/without_mask/1_0_jiayuanyuan_0200.jpg,without_mask,without_mask,0.998695,0.998695,1
+dataset/processed/test/without_mask/1_0_jinchen_0004.jpg,without_mask,without_mask,0.999920,0.999920,1
+dataset/processed/test/without_mask/1_0_jinchen_0064.jpg,without_mask,without_mask,0.994797,0.994797,1
+dataset/processed/test/without_mask/1_0_jinchen_0065.jpg,without_mask,without_mask,0.684280,0.684280,1
+dataset/processed/test/without_mask/1_0_lijinming_0095.jpg,without_mask,without_mask,0.999905,0.999905,1
+dataset/processed/test/without_mask/1_0_liuqianhan_0087.jpg,without_mask,without_mask,0.999364,0.999364,1
+dataset/processed/test/without_mask/1_0_liuqianhan_0093.jpg,without_mask,without_mask,0.999578,0.999578,1
+dataset/processed/test/without_mask/1_0_liwen_0001.jpg,without_mask,without_mask,0.999977,0.999977,1
+dataset/processed/test/without_mask/1_0_lixirui_0065.jpg,without_mask,without_mask,0.995908,0.995908,1
+dataset/processed/test/without_mask/1_0_lixirui_0083.jpg,without_mask,without_mask,0.999434,0.999434,1
+dataset/processed/test/without_mask/1_0_luojin_0019.jpg,without_mask,without_mask,0.999379,0.999379,1
+dataset/processed/test/without_mask/1_0_luojin_0062.jpg,without_mask,without_mask,0.998041,0.998041,1
+dataset/processed/test/without_mask/1_0_luojin_0067.jpg,without_mask,without_mask,0.996178,0.996178,1
+dataset/processed/test/without_mask/1_0_luojin_0099.jpg,without_mask,without_mask,0.996528,0.996528,1
+dataset/processed/test/without_mask/1_0_luojin_0127.jpg,without_mask,without_mask,0.996745,0.996745,1
+dataset/processed/test/without_mask/1_0_nieyuan_0061.jpg,without_mask,without_mask,0.999785,0.999785,1
+dataset/processed/test/without_mask/1_0_nieyuan_0069.jpg,without_mask,without_mask,0.999111,0.999111,1
+dataset/processed/test/without_mask/1_0_nieyuan_0077.jpg,without_mask,without_mask,0.999943,0.999943,1
+dataset/processed/test/without_mask/1_0_nieyuan_0097.jpg,without_mask,without_mask,0.941778,0.941778,1
+dataset/processed/test/without_mask/1_0_nieyuan_0099.jpg,without_mask,without_mask,0.999911,0.999911,1
+dataset/processed/test/without_mask/1_0_qiqi_0077.jpg,without_mask,without_mask,0.999805,0.999805,1
+dataset/processed/test/without_mask/1_0_qiqi_0083.jpg,without_mask,without_mask,0.999012,0.999012,1
+dataset/processed/test/without_mask/1_0_qiqi_0084.jpg,without_mask,without_mask,0.994831,0.994831,1
+dataset/processed/test/without_mask/1_0_sunhonglei_0018.jpg,without_mask,without_mask,0.999421,0.999421,1
+dataset/processed/test/without_mask/1_0_zhourunfa_0128.jpg,without_mask,without_mask,0.999953,0.999953,1
+dataset/processed/test/without_mask/201.jpg,without_mask,without_mask,0.999495,0.999495,1
+dataset/processed/test/without_mask/204.jpg,without_mask,without_mask,0.999956,0.999956,1
+dataset/processed/test/without_mask/215.jpg,without_mask,without_mask,0.999310,0.999310,1
+dataset/processed/test/without_mask/218.jpg,without_mask,without_mask,0.999731,0.999731,1
+dataset/processed/test/without_mask/223.jpg,without_mask,without_mask,0.969774,0.969774,1
+dataset/processed/test/without_mask/242.jpg,without_mask,without_mask,0.999771,0.999771,1
+dataset/processed/test/without_mask/243.jpg,without_mask,without_mask,0.644146,0.644146,1
+dataset/processed/test/without_mask/246.jpg,without_mask,without_mask,0.999943,0.999943,1
+dataset/processed/test/without_mask/250.jpg,without_mask,without_mask,0.998694,0.998694,1
+dataset/processed/test/without_mask/254.jpg,without_mask,without_mask,0.985522,0.985522,1
+dataset/processed/test/without_mask/264.jpg,without_mask,with_mask,0.040411,0.959589,0
+dataset/processed/test/without_mask/280.jpg,without_mask,without_mask,0.999726,0.999726,1
+dataset/processed/test/without_mask/282.jpg,without_mask,without_mask,0.999513,0.999513,1
+dataset/processed/test/without_mask/283.jpg,without_mask,with_mask,0.026676,0.973324,0
+dataset/processed/test/without_mask/29.jpg,without_mask,without_mask,0.999652,0.999652,1
+dataset/processed/test/without_mask/294.jpg,without_mask,without_mask,0.992152,0.992152,1
+dataset/processed/test/without_mask/300.jpg,without_mask,without_mask,0.999946,0.999946,1
+dataset/processed/test/without_mask/319.jpg,without_mask,without_mask,0.999869,0.999869,1
+dataset/processed/test/without_mask/322.jpg,without_mask,without_mask,0.861283,0.861283,1
+dataset/processed/test/without_mask/330.jpg,without_mask,without_mask,0.998817,0.998817,1
+dataset/processed/test/without_mask/332.jpg,without_mask,without_mask,0.990387,0.990387,1
+dataset/processed/test/without_mask/339.jpg,without_mask,without_mask,0.986458,0.986458,1
+dataset/processed/test/without_mask/356.jpg,without_mask,with_mask,0.008921,0.991079,0
+dataset/processed/test/without_mask/360.jpg,without_mask,without_mask,0.999939,0.999939,1
+dataset/processed/test/without_mask/361.jpg,without_mask,without_mask,0.996673,0.996673,1
+dataset/processed/test/without_mask/401.jpg,without_mask,without_mask,0.999695,0.999695,1
+dataset/processed/test/without_mask/405.jpg,without_mask,without_mask,0.900859,0.900859,1
+dataset/processed/test/without_mask/416.jpg,without_mask,without_mask,0.999950,0.999950,1
+dataset/processed/test/without_mask/422.jpg,without_mask,with_mask,0.185506,0.814494,0
+dataset/processed/test/without_mask/423.jpg,without_mask,without_mask,0.976064,0.976064,1
+dataset/processed/test/without_mask/440.jpg,without_mask,without_mask,0.915727,0.915727,1
+dataset/processed/test/without_mask/449.jpg,without_mask,with_mask,0.036493,0.963507,0
+dataset/processed/test/without_mask/459.jpg,without_mask,without_mask,0.820472,0.820472,1
+dataset/processed/test/without_mask/468.jpg,without_mask,without_mask,0.989552,0.989552,1
+dataset/processed/test/without_mask/47.jpg,without_mask,without_mask,0.999351,0.999351,1
+dataset/processed/test/without_mask/51.jpg,without_mask,without_mask,0.999855,0.999855,1
+dataset/processed/test/without_mask/59.jpg,without_mask,without_mask,0.998967,0.998967,1
+dataset/processed/test/without_mask/62.jpg,without_mask,without_mask,0.986653,0.986653,1
+dataset/processed/test/without_mask/63.jpg,without_mask,without_mask,0.943599,0.943599,1
+dataset/processed/test/without_mask/65.jpg,without_mask,without_mask,0.999866,0.999866,1
+dataset/processed/test/without_mask/66.jpg,without_mask,without_mask,0.997025,0.997025,1
+dataset/processed/test/without_mask/70.jpg,without_mask,without_mask,0.995277,0.995277,1
+dataset/processed/test/without_mask/80.jpg,without_mask,without_mask,0.999091,0.999091,1
+dataset/processed/test/without_mask/94.jpg,without_mask,without_mask,0.817299,0.817299,1
+dataset/processed/test/without_mask/augmented_image_116.jpg,without_mask,without_mask,0.999238,0.999238,1
+dataset/processed/test/without_mask/augmented_image_120.jpg,without_mask,without_mask,0.999174,0.999174,1
+dataset/processed/test/without_mask/augmented_image_126.jpg,without_mask,without_mask,0.999270,0.999270,1
+dataset/processed/test/without_mask/augmented_image_127.jpg,without_mask,without_mask,0.999307,0.999307,1
+dataset/processed/test/without_mask/augmented_image_13.jpg,without_mask,without_mask,0.996054,0.996054,1
+dataset/processed/test/without_mask/augmented_image_147.jpg,without_mask,without_mask,0.889139,0.889139,1
+dataset/processed/test/without_mask/augmented_image_151.jpg,without_mask,without_mask,0.556599,0.556599,1
+dataset/processed/test/without_mask/augmented_image_155.jpg,without_mask,without_mask,0.999944,0.999944,1
+dataset/processed/test/without_mask/augmented_image_158.jpg,without_mask,without_mask,0.989975,0.989975,1
+dataset/processed/test/without_mask/augmented_image_16.jpg,without_mask,without_mask,0.999837,0.999837,1
+dataset/processed/test/without_mask/augmented_image_160.jpg,without_mask,without_mask,0.996285,0.996285,1
+dataset/processed/test/without_mask/augmented_image_161.jpg,without_mask,without_mask,0.988984,0.988984,1
+dataset/processed/test/without_mask/augmented_image_175.jpg,without_mask,without_mask,0.999162,0.999162,1
+dataset/processed/test/without_mask/augmented_image_176.jpg,without_mask,without_mask,0.999179,0.999179,1
+dataset/processed/test/without_mask/augmented_image_185.jpg,without_mask,without_mask,0.999711,0.999711,1
+dataset/processed/test/without_mask/augmented_image_201.jpg,without_mask,without_mask,0.998663,0.998663,1
+dataset/processed/test/without_mask/augmented_image_203.jpg,without_mask,with_mask,0.072892,0.927108,0
+dataset/processed/test/without_mask/augmented_image_204.jpg,without_mask,with_mask,0.059125,0.940875,0
+dataset/processed/test/without_mask/augmented_image_208.jpg,without_mask,without_mask,0.989844,0.989844,1
+dataset/processed/test/without_mask/augmented_image_214.jpg,without_mask,without_mask,0.817991,0.817991,1
+dataset/processed/test/without_mask/augmented_image_215.jpg,without_mask,without_mask,0.981569,0.981569,1
+dataset/processed/test/without_mask/augmented_image_226.jpg,without_mask,without_mask,0.999337,0.999337,1
+dataset/processed/test/without_mask/augmented_image_250.jpg,without_mask,without_mask,0.902713,0.902713,1
+dataset/processed/test/without_mask/augmented_image_251.jpg,without_mask,without_mask,0.944172,0.944172,1
+dataset/processed/test/without_mask/augmented_image_269.jpg,without_mask,without_mask,0.999648,0.999648,1
+dataset/processed/test/without_mask/augmented_image_270.jpg,without_mask,without_mask,0.999554,0.999554,1
+dataset/processed/test/without_mask/augmented_image_281.jpg,without_mask,without_mask,0.999796,0.999796,1
+dataset/processed/test/without_mask/augmented_image_282.jpg,without_mask,without_mask,0.999873,0.999873,1
+dataset/processed/test/without_mask/augmented_image_284.jpg,without_mask,without_mask,0.987374,0.987374,1
+dataset/processed/test/without_mask/augmented_image_285.jpg,without_mask,without_mask,0.995705,0.995705,1
+dataset/processed/test/without_mask/augmented_image_296.jpg,without_mask,without_mask,0.912036,0.912036,1
+dataset/processed/test/without_mask/augmented_image_30.jpg,without_mask,without_mask,0.738350,0.738350,1
+dataset/processed/test/without_mask/augmented_image_301.jpg,without_mask,without_mask,0.999256,0.999256,1
+dataset/processed/test/without_mask/augmented_image_303.jpg,without_mask,without_mask,0.998684,0.998684,1
+dataset/processed/test/without_mask/augmented_image_304.jpg,without_mask,without_mask,0.979690,0.979690,1
+dataset/processed/test/without_mask/augmented_image_31.jpg,without_mask,with_mask,0.206719,0.793281,0
+dataset/processed/test/without_mask/augmented_image_37.jpg,without_mask,without_mask,0.999563,0.999563,1
+dataset/processed/test/without_mask/augmented_image_58.jpg,without_mask,without_mask,0.999732,0.999732,1
+dataset/processed/test/without_mask/augmented_image_63.jpg,without_mask,without_mask,0.994707,0.994707,1
+dataset/processed/test/without_mask/augmented_image_66.jpg,without_mask,without_mask,0.994909,0.994909,1
+dataset/processed/test/without_mask/augmented_image_68.jpg,without_mask,without_mask,0.930739,0.930739,1
+dataset/processed/test/without_mask/augmented_image_69.jpg,without_mask,without_mask,0.989252,0.989252,1
+dataset/processed/test/without_mask/augmented_image_76.jpg,without_mask,without_mask,0.990636,0.990636,1
+dataset/processed/test/without_mask/augmented_image_90.jpg,without_mask,without_mask,0.926039,0.926039,1
+dataset/processed/test/without_mask/augmented_image_91.jpg,without_mask,without_mask,0.998107,0.998107,1
+dataset/processed/test/without_mask/augmented_image_92.jpg,without_mask,without_mask,0.989957,0.989957,1

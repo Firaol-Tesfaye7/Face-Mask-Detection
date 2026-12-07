@@ -1,0 +1,125 @@
+{
+  "machine": {
+    "cpu_cores": 1,
+    "python": "3.12.3",
+    "tensorflow": "2.20.0",
+    "opencv": "4.11.0"
+  },
+  "cnn_inference": {
+    "batch_1": {
+      "model.predict": {
+        "median_ms": 56.9,
+        "mean_ms": 61.1,
+        "p95_ms": 98.9
+      },
+      "compiled_tf_function": {
+        "median_ms": 4.2,
+        "mean_ms": 4.5,
+        "p95_ms": 5.4
+      }
+    },
+    "batch_4": {
+      "model.predict": {
+        "median_ms": 106.8,
+        "mean_ms": 106.6,
+        "p95_ms": 117.9
+      },
+      "compiled_tf_function": {
+        "median_ms": 13.9,
+        "mean_ms": 15.3,
+        "p95_ms": 19.5
+      }
+    },
+    "batch_8": {
+      "model.predict": {
+        "median_ms": 116.0,
+        "mean_ms": 116.3,
+        "p95_ms": 120.4
+      },
+      "compiled_tf_function": {
+        "median_ms": 28.7,
+        "mean_ms": 30.6,
+        "p95_ms": 36.1
+      }
+    }
+  },
+  "face_detector_only": {
+    "640x360": {
+      "median_ms": 31.8,
+      "mean_ms": 31.8,
+      "p95_ms": 32.6
+    },
+    "960x540": {
+      "median_ms": 29.8,
+      "mean_ms": 31.0,
+      "p95_ms": 34.4
+    }
+  },
+  "pipeline": {
+    "1_face_960x540": {
+      "faces_found": 1,
+      "optimised_compiled": {
+        "median_ms": 35.3,
+        "mean_ms": 35.4,
+        "p95_ms": 36.6
+      },
+      "unoptimised_model_predict": {
+        "median_ms": 89.1,
+        "mean_ms": 92.5,
+        "p95_ms": 102.1
+      }
+    },
+    "3_faces_960x540": {
+      "faces_found": 2,
+      "optimised_compiled": {
+        "median_ms": 39.6,
+        "mean_ms": 39.6,
+        "p95_ms": 40.2
+      },
+      "unoptimised_model_predict": {
+        "median_ms": 83.4,
+        "mean_ms": 83.7,
+        "p95_ms": 85.6
+      }
+    },
+    "4_faces_960x540": {
+      "faces_found": 4,
+      "optimised_compiled": {
+        "median_ms": 47.2,
+        "mean_ms": 47.2,
+        "p95_ms": 48.1
+      },
+      "unoptimised_model_predict": {
+        "median_ms": 131.2,
+        "mean_ms": 132.1,
+        "p95_ms": 139.2
+      }
+    },
+    "crowd_960x540": {
+      "faces_found": 8,
+      "optimised_compiled": {
+        "median_ms": 62.3,
+        "mean_ms": 62.1,
+        "p95_ms": 63.2
+      },
+      "unoptimised_model_predict": {
+        "median_ms": 127.8,
+        "mean_ms": 133.1,
+        "p95_ms": 165.5
+      }
+    }
+  },
+  "http": {
+    "frame_640x360_jpeg_kb": 17.7,
+    "POST /detect-faces (in-process TestClient)": {
+      "median_ms": 41.9,
+      "mean_ms": 44.9,
+      "p95_ms": 57.5
+    },
+    "POST /predict-image (in-process TestClient)": {
+      "median_ms": 8.2,
+      "mean_ms": 8.2,
+      "p95_ms": 8.7
+    }
+  }
+}

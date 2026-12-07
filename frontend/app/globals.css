@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 195 22% 96%;
+    --foreground: 200 45% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 200 45% 11%;
+    --primary: 200 50% 14%;
+    --primary-foreground: 195 22% 96%;
+    --secondary: 195 20% 91%;
+    --secondary-foreground: 200 45% 11%;
+    --muted: 195 20% 92%;
+    --muted-foreground: 200 15% 38%;
+    --destructive: 0 70% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 195 16% 84%;
+    --input: 195 16% 84%;
+    --ring: 187 80% 28%;
+    --radius: 0.5rem;
+    /* classification colours: teal = mask detected, amber-red = no mask */
+    --masked: 168 75% 22%;
+    --masked-soft: 168 45% 92%;
+    --unmasked: 20 85% 38%;
+    --unmasked-soft: 24 90% 94%;
+  }
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground antialiased; }
+}

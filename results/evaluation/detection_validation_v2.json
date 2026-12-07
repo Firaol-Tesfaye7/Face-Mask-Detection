@@ -1,0 +1,109 @@
+{
+  "split": "validation",
+  "model": "models/face_mask_detectors_v2_candidate.h5",
+  "images": 600,
+  "per_class_images": {
+    "with_mask": 318,
+    "without_mask": 282
+  },
+  "image_limit_px": 640,
+  "dnn": {
+    "detection_rate": 0.9417,
+    "per_class_detection_rate": {
+      "with_mask": 0.8899,
+      "without_mask": 1.0
+    },
+    "faces_per_image_mean": 1.257,
+    "detect_ms_per_image_mean": 34.6
+  },
+  "images_with_a_detected_face": 565,
+  "whole_image_accuracy_on_same_subset": 0.9469,
+  "margin_results": {
+    "0.0": {
+      "accuracy_on_detected": 0.908,
+      "per_class_accuracy": {
+        "with_mask": 0.9011,
+        "without_mask": 0.9149
+      }
+    },
+    "0.1": {
+      "accuracy_on_detected": 0.9257,
+      "per_class_accuracy": {
+        "with_mask": 0.9258,
+        "without_mask": 0.9255
+      }
+    },
+    "0.2": {
+      "accuracy_on_detected": 0.9363,
+      "per_class_accuracy": {
+        "with_mask": 0.9399,
+        "without_mask": 0.9326
+      }
+    },
+    "0.3": {
+      "accuracy_on_detected": 0.9434,
+      "per_class_accuracy": {
+        "with_mask": 0.9541,
+        "without_mask": 0.9326
+      }
+    },
+    "0.4": {
+      "accuracy_on_detected": 0.9487,
+      "per_class_accuracy": {
+        "with_mask": 0.9647,
+        "without_mask": 0.9326
+      }
+    },
+    "0.5": {
+      "accuracy_on_detected": 0.9416,
+      "per_class_accuracy": {
+        "with_mask": 0.9647,
+        "without_mask": 0.9184
+      }
+    },
+    "0.6": {
+      "accuracy_on_detected": 0.9451,
+      "per_class_accuracy": {
+        "with_mask": 0.9611,
+        "without_mask": 0.9291
+      }
+    },
+    "0.8": {
+      "accuracy_on_detected": 0.9416,
+      "per_class_accuracy": {
+        "with_mask": 0.9576,
+        "without_mask": 0.9255
+      }
+    },
+    "1.0": {
+      "accuracy_on_detected": 0.9398,
+      "per_class_accuracy": {
+        "with_mask": 0.9647,
+        "without_mask": 0.9149
+      }
+    }
+  },
+  "haar": {
+    "detection_rate": 0.3667,
+    "per_class_detection_rate": {
+      "with_mask": 0.1761,
+      "without_mask": 0.5816
+    },
+    "faces_per_image_mean": 0.417,
+    "detect_ms_per_image_mean": 28.7,
+    "parameters": "scaleFactor 1.1, minNeighbors 5, minSize 30x30 (defaults, not tuned)"
+  },
+  "chosen_margin_rule": "best validation accuracy among margins <= 0.5",
+  "chosen_margin": 0.4,
+  "end_to_end_accuracy_counting_misses_as_errors": {
+    "0.0": 0.855,
+    "0.1": 0.8717,
+    "0.2": 0.8817,
+    "0.3": 0.8883,
+    "0.4": 0.8933,
+    "0.5": 0.8867,
+    "0.6": 0.89,
+    "0.8": 0.8867,
+    "1.0": 0.885
+  }
+}

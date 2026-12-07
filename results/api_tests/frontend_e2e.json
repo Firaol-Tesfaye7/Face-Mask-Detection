@@ -1,0 +1,24 @@
+{
+  "mask_image": "0_0_0 copy 29.jpg",
+  "nomask_image": "augmented_image_269.jpg",
+  "steps": {
+    "status_badge": "Backend online \u00b7 model loaded",
+    "classify_mask": {
+      "label": "With Mask",
+      "confidence": "99.9%"
+    },
+    "classify_nomask": {
+      "label": "Without Mask",
+      "confidence": "100.0%"
+    },
+    "wrong_type_client_error": "Could not classify\n\"notes.txt\" is not a supported image. Choose a JPEG, PNG, WebP or BMP file.",
+    "corrupt_image_server_error": "Could not classify\nThe file could not be decoded as an image.",
+    "mobile_horizontal_overflow": false,
+    "backend_offline_error": "Could not classify\nCannot reach the backend at http://localhost:8000. Start it with: uvicorn app.main:app --port 8000"
+  },
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED"
+  ]
+}

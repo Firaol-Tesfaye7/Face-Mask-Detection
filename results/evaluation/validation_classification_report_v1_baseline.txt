@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+   with_mask     0.9492    0.9403    0.9447       318
+without_mask     0.9333    0.9433    0.9383       282
+
+    accuracy                         0.9417       600
+   macro avg     0.9413    0.9418    0.9415       600
+weighted avg     0.9417    0.9417    0.9417       600

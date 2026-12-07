@@ -1,0 +1,7 @@
+dataset
+results
+documentation
+.venv
+**/node_modules
+**/.next
+**/__pycache__

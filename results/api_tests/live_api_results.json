@@ -1,0 +1,188 @@
+{
+  "url": "http://127.0.0.1:8000",
+  "health": {
+    "status": "ok",
+    "model_loaded": true,
+    "model_file": "face_mask_detectors.h5",
+    "model_parameters": 1203825,
+    "input_size": [
+      200,
+      200,
+      3
+    ],
+    "classes": {
+      "0": "with_mask",
+      "1": "without_mask"
+    },
+    "decision_threshold": 0.5,
+    "face_detector_loaded": true,
+    "face_detector": "OpenCV ResNet-10 SSD (res10_300x300)",
+    "error": null
+  },
+  "per_class": {
+    "with_mask": {
+      "sent": 25,
+      "correct": 24,
+      "samples": [
+        {
+          "file": "0323.jpg",
+          "predicted": "with_mask",
+          "confidence_percent": 100.0,
+          "correct": true,
+          "ms": 5.78
+        },
+        {
+          "file": "0803.jpg",
+          "predicted": "with_mask",
+          "confidence_percent": 99.91,
+          "correct": true,
+          "ms": 5.45
+        },
+        {
+          "file": "0_0_0 copy 11.jpg",
+          "predicted": "with_mask",
+          "confidence_percent": 99.76,
+          "correct": true,
+          "ms": 6.08
+        },
+        {
+          "file": "0_0_0 copy 13.jpg",
+          "predicted": "with_mask",
+          "confidence_percent": 100.0,
+          "correct": true,
+          "ms": 5.86
+        },
+        {
+          "file": "0_0_0 copy 28.jpg",
+          "predicted": "with_mask",
+          "confidence_percent": 100.0,
+          "correct": true,
+          "ms": 5.75
+        }
+      ]
+    },
+    "without_mask": {
+      "sent": 25,
+      "correct": 25,
+      "samples": [
+        {
+          "file": "0_0_anhu_0062.jpg",
+          "predicted": "without_mask",
+          "confidence_percent": 99.65,
+          "correct": true,
+          "ms": 3.39
+        },
+        {
+          "file": "0_0_baobeier_0014.jpg",
+          "predicted": "without_mask",
+          "confidence_percent": 97.79,
+          "correct": true,
+          "ms": 3.46
+        },
+        {
+          "file": "0_0_caiguoqing_0146.jpg",
+          "predicted": "without_mask",
+          "confidence_percent": 99.98,
+          "correct": true,
+          "ms": 3.52
+        },
+        {
+          "file": "0_0_caiyilin_0029.jpg",
+          "predicted": "without_mask",
+          "confidence_percent": 96.56,
+          "correct": true,
+          "ms": 3.35
+        },
+        {
+          "file": "0_0_caizhuoyan_0068.jpg",
+          "predicted": "without_mask",
+          "confidence_percent": 98.26,
+          "correct": true,
+          "ms": 3.46
+        }
+      ]
+    }
+  },
+  "error_cases": {
+    "text/plain file": {
+      "status": 415,
+      "detail": "Unsupported file type 'text/plain'. Use JPEG, PNG, WebP or BMP."
+    },
+    "corrupt jpeg": {
+      "status": 422,
+      "detail": "The file could not be decoded as an image."
+    },
+    "empty png": {
+      "status": 422,
+      "detail": "The uploaded file is empty."
+    },
+    "truncated png header": {
+      "status": 422,
+      "detail": "The file could not be decoded as an image."
+    },
+    "6 MB file": {
+      "status": 413,
+      "detail": "File is larger than 5 MB."
+    },
+    "no file field": {
+      "status": 422
+    }
+  },
+  "max_abs_score_diff_api_vs_offline_eval": 1.0000000000287557e-06,
+  "cors_preflight_localhost_3000": {
+    "status": 200,
+    "allow_origin": "http://localhost:3000"
+  },
+  "detect_faces": {
+    "per_class": {
+      "with_mask": {
+        "sent": 25,
+        "images_with_a_face_found": 22,
+        "top_face_classified_correctly": 22
+      },
+      "without_mask": {
+        "sent": 25,
+        "images_with_a_face_found": 25,
+        "top_face_classified_correctly": 24
+      }
+    },
+    "error_cases": {
+      "text/plain file": 415,
+      "corrupt jpeg": 422,
+      "empty png": 422,
+      "truncated png header": 422,
+      "6 MB file": 413,
+      "threshold 0.01 (out of range)": 422
+    },
+    "three_face_scene": {
+      "summary": {
+        "total": 3,
+        "with_mask": 2,
+        "without_mask": 1
+      },
+      "faces": [
+        [
+          "Without Mask",
+          78.17
+        ],
+        [
+          "With Mask",
+          98.85
+        ],
+        [
+          "With Mask",
+          66.71
+        ]
+      ],
+      "timing_ms": {
+        "detection": 53.7,
+        "classification": 21.9,
+        "total": 75.6
+      }
+    },
+    "cors_preflight": {
+      "status": 200,
+      "allow_origin": "http://localhost:3000"
+    }
+  }
+}

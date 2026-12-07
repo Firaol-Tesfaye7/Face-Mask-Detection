@@ -1,0 +1,15 @@
+# NOT BUILT OR TESTED in the development environment (Docker was not available).
+#   docker compose up --build        ->  http://localhost:3000
+# The camera only works on http://localhost or over HTTPS (browser security rule).
+services:
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      CORS_ORIGINS: "http://localhost:3000,http://127.0.0.1:3000"
+    ports: ["8000:8000"]
+  frontend:
+    build:
+      context: ./frontend
+      args: { NEXT_PUBLIC_API_URL: "http://localhost:8000" }
+    ports: ["3000:3000"]
+    depends_on: [backend]

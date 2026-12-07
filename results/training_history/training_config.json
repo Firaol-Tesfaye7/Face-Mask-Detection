@@ -1,0 +1,44 @@
+{
+  "architecture": "Sequential: 3x[Conv2D(3x3, same) + BatchNorm + ReLU + MaxPool(2)] -> MaxPool(2) -> Flatten -> Dropout(0.5) -> Dense(128, ReLU) -> Dropout(0.3) -> Dense(1, sigmoid)",
+  "conv_filters": [
+    16,
+    32,
+    64
+  ],
+  "input_shape": [
+    200,
+    200,
+    3
+  ],
+  "class_index": {
+    "with_mask": 0,
+    "without_mask": 1
+  },
+  "loss": "binary_crossentropy",
+  "optimizer": "Adam",
+  "initial_lr": 0.001,
+  "batch_size": 32,
+  "max_epochs": 20,
+  "early_stopping_patience": 5,
+  "lr_reduction": "x0.5 every 2 epochs without val_loss improvement",
+  "augmentation": "random horizontal flip, brightness +-0.15, contrast 0.85-1.15 (training only)",
+  "class_weight": {
+    "0": 0.9439,
+    "1": 1.0632
+  },
+  "seed": 42,
+  "epochs_run": 12,
+  "best_epoch": 7,
+  "best_val_loss": 0.13501955568790436,
+  "train_images": 2792,
+  "validation_images": 600,
+  "parameters": 1203825,
+  "h5_roundtrip_max_abs_diff": 0.0,
+  "versions": {
+    "python": "3.12.3",
+    "tensorflow": "2.20.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.4"
+  },
+  "training_seconds_total": 955.8
+}

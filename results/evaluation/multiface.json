@@ -1,0 +1,55 @@
+{
+  "model": "models/face_mask_detectors.h5",
+  "margin": 0.4,
+  "pool_images": 540,
+  "by_k": {
+    "2": {
+      "faces": 100,
+      "detected": 84,
+      "correct": 83,
+      "false_det": 0,
+      "dup": 0,
+      "collages": 50,
+      "recall": 0.84,
+      "accuracy_on_detected": 0.9881,
+      "end_to_end_accuracy": 0.83,
+      "false_detections_per_collage": 0.0
+    },
+    "3": {
+      "faces": 150,
+      "detected": 118,
+      "correct": 109,
+      "false_det": 0,
+      "dup": 3,
+      "collages": 50,
+      "recall": 0.7867,
+      "accuracy_on_detected": 0.9237,
+      "end_to_end_accuracy": 0.7267,
+      "false_detections_per_collage": 0.0
+    },
+    "4": {
+      "faces": 200,
+      "detected": 151,
+      "correct": 143,
+      "false_det": 0,
+      "dup": 0,
+      "collages": 50,
+      "recall": 0.755,
+      "accuracy_on_detected": 0.947,
+      "end_to_end_accuracy": 0.715,
+      "false_detections_per_collage": 0.0
+    }
+  },
+  "overall": {
+    "faces": 450,
+    "detected": 353,
+    "correct": 335,
+    "false_det": 0,
+    "dup": 3,
+    "collages": 150,
+    "recall": 0.7844,
+    "accuracy_on_detected": 0.949,
+    "end_to_end_accuracy": 0.7444,
+    "false_detections_per_collage": 0.0
+  }
+}

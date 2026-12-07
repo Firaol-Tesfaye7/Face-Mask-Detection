@@ -1,0 +1,474 @@
+{
+  "dataset_source": "https://github.com/chandrikadeb7/Face-Mask-Detection (dataset/ folder, MIT license)",
+  "source_commit": "7e500749401bad4bb338790fbdb89b58e41ef2d9",
+  "raw_file_counts": {
+    "with_mask": 2165,
+    "without_mask": 1930
+  },
+  "raw_total": 4095,
+  "corrupted_files": [],
+  "decodable_total": 4095,
+  "extensions": {
+    ".png": 230,
+    ".jpg": 3765,
+    ".jpeg": 97,
+    ".webp": 2,
+    ".jpg_1088wx1632h": 1
+  },
+  "exact_duplicates_removed": [
+    {
+      "class": "with_mask",
+      "file": "with_mask_3.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_0 copy 74.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask_24.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_0 copy 75.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_0 copy 76.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask_46.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_0 copy 77.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_28 copy 2.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask_95.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_7 copy 17.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_1 copy 8.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_7 copy 6.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_9 copy 4.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_26.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_6 copy 23.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_4 copy 31.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "122.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_5 copy 26.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_0_8 copy 17.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "114.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_1_15.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_1_18 copy 2.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "0_1_6 copy.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "yell5.png"
+    },
+    {
+      "class": "with_mask",
+      "file": "238.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "1_0_1 copy 19.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "1_0_1 copy 3 2.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "327.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "1_0_13 copy 5.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "1_0_15 copy 5.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask_1157.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "1_0_3 copy 8.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "33.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask_1717.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask076.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask177.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask185.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask192.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask222.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask286.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask243.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask309.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask257.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask364.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask_3454.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask409.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask427.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask429.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "with_mask_3685.jpg"
+    },
+    {
+      "class": "with_mask",
+      "file": "yell11.png"
+    },
+    {
+      "class": "without_mask",
+      "file": "2020-06-23-120048 (copy).jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "2020-06-23-120048.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "2020-06-23-120107 (copy).jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "2020-06-23-120107.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "2020-06-23-120235 (copy).jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "2020-06-23-120235.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "2020-06-23-120241 (copy).jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "2020-06-23-120241.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_106.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_107.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_111.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_134.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_136.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_138.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_143.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_144.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_145.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_149.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_216.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_152.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_156.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_169.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_173.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_183.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_189.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_20.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_205.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_209.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_22.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_292.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_293.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_294.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_53.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_55.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_52.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_273.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_230.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_231.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_236.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_238.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_243.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_246.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_272.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_280.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_78.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_80.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_81.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_42.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_62.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_61.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_70.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_73.jpg"
+    },
+    {
+      "class": "without_mask",
+      "file": "augmented_image_87.jpg"
+    }
+  ],
+  "cross_class_conflicts_removed": [],
+  "near_duplicate_threshold_hamming": 2,
+  "near_duplicate_groups_size_gt1": 88,
+  "images_in_near_duplicate_groups": 218,
+  "kept_total": 3992,
+  "kept_per_class": {
+    "with_mask": 2115,
+    "without_mask": 1877
+  },
+  "split_fractions_requested": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "split_counts": {
+    "train": {
+      "with_mask": 1479,
+      "without_mask": 1313
+    },
+    "validation": {
+      "with_mask": 318,
+      "without_mask": 282
+    },
+    "test": {
+      "with_mask": 318,
+      "without_mask": 282
+    }
+  },
+  "seed": 42,
+  "leakage_check": {
+    "exact_cross_split_duplicates": 0,
+    "near_duplicate_cross_split_pairs": 0
+  },
+  "image_size_px": {
+    "width_min": 26,
+    "width_median": 152.0,
+    "width_max": 5760,
+    "height_min": 27,
+    "height_median": 148.0,
+    "height_max": 5412,
+    "smaller_than_64px_any_side": 173
+  }
+}

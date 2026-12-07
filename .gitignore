@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+frontend/tsconfig.tsbuildinfo
+# Generated / large, re-creatable
+dataset/raw/
+dataset/processed/*/
+dataset/processed/.cache/
+models/*.h5
+models/face_detector/*.caffemodel
+models/checkpoints/
+.env.local

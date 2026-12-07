@@ -1,0 +1,23 @@
+{
+  "note": "qualitative only; no ground-truth boxes",
+  "examples": [
+    {
+      "file": "dataset/raw/with_mask/with_mask376.jpg",
+      "faces_found": 8,
+      "summary": {
+        "total": 8,
+        "with_mask": 7,
+        "without_mask": 1
+      }
+    },
+    {
+      "file": "dataset/raw/with_mask/with_mask314.jpg",
+      "faces_found": 5,
+      "summary": {
+        "total": 5,
+        "with_mask": 5,
+        "without_mask": 0
+      }
+    }
+  ]
+}

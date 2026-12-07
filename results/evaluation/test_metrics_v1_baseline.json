@@ -1,0 +1,44 @@
+{
+  "split": "test",
+  "n_images": 600,
+  "model": "face_mask_detectors.h5",
+  "accuracy": 0.9466666666666667,
+  "roc_auc": 0.9873210223471164,
+  "per_class": {
+    "with_mask": {
+      "precision": 0.949685534591195,
+      "recall": 0.949685534591195,
+      "f1": 0.949685534591195,
+      "support": 318
+    },
+    "without_mask": {
+      "precision": 0.9432624113475178,
+      "recall": 0.9432624113475178,
+      "f1": 0.9432624113475178,
+      "support": 282
+    }
+  },
+  "macro_avg": {
+    "precision": 0.9464739729693563,
+    "recall": 0.9464739729693563,
+    "f1": 0.9464739729693563
+  },
+  "confusion_matrix": {
+    "labels": [
+      "with_mask",
+      "without_mask"
+    ],
+    "matrix": [
+      [
+        302,
+        16
+      ],
+      [
+        16,
+        266
+      ]
+    ],
+    "note": "rows = true class, columns = predicted class"
+  },
+  "misclassified": 32
+}

@@ -1,0 +1,41 @@
+{
+  "steps": {
+    "status_badge": "Backend online \u00b7 model and face detector loaded",
+    "photo_single": {
+      "total": "1",
+      "mask": "0",
+      "nomask": "1",
+      "boxes_drawn": 1
+    },
+    "photo_group": {
+      "total": "3",
+      "mask": "2",
+      "nomask": "1",
+      "boxes_drawn": 3
+    },
+    "whole_image_mode": "Without Mask",
+    "wrong_type": "Could not analyse \"notes.txt\" is not a supported image. Choose a JPEG, PNG, WebP or BMP file.",
+    "corrupt_image": "Could not analyse The file could not be decoded as an image.",
+    "webcam_running": {
+      "total": "3",
+      "mask": "2",
+      "nomask": "1",
+      "latency": "1081 ms",
+      "fps": "1.6",
+      "boxes_drawn": 3
+    },
+    "webcam_stopped": {
+      "camera_off_message": true,
+      "video_stream_released": true
+    },
+    "tab_switch_keeps_camera_off": true,
+    "mobile_photo_overflow": false,
+    "mobile_webcam_overflow": false,
+    "no_camera_or_denied": "Camera No camera was found on this computer.",
+    "backend_lost_during_webcam": "Camera Stopped after repeated failures. Cannot reach the backend at http://localhost:8000. Start it with: python -m uvicorn app.main:app --port 8000",
+    "camera_stopped_after_failures": true
+  },
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)"
+  ]
+}

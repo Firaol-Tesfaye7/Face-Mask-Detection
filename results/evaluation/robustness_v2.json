@@ -1,0 +1,103 @@
+{
+  "model": "models/face_mask_detectors.h5",
+  "margin": 0.4,
+  "images": 600,
+  "conditions": {
+    "original": {
+      "whole_image_accuracy": 0.9467,
+      "pipeline": {
+        "detection_rate": 0.94,
+        "accuracy_on_detected": 0.9663,
+        "end_to_end_accuracy": 0.9083
+      }
+    },
+    "dark_x0.4": {
+      "whole_image_accuracy": 0.9367,
+      "pipeline": {
+        "detection_rate": 0.895,
+        "accuracy_on_detected": 0.959,
+        "end_to_end_accuracy": 0.8583
+      }
+    },
+    "very_dark_x0.2": {
+      "whole_image_accuracy": 0.9267,
+      "pipeline": {
+        "detection_rate": 0.66,
+        "accuracy_on_detected": 0.9192,
+        "end_to_end_accuracy": 0.6067
+      }
+    },
+    "bright_x1.8": {
+      "whole_image_accuracy": 0.7967,
+      "pipeline": {
+        "detection_rate": 0.8667,
+        "accuracy_on_detected": 0.825,
+        "end_to_end_accuracy": 0.715
+      }
+    },
+    "low_contrast": {
+      "whole_image_accuracy": 0.9217,
+      "pipeline": {
+        "detection_rate": 0.8567,
+        "accuracy_on_detected": 0.9436,
+        "end_to_end_accuracy": 0.8083
+      }
+    },
+    "backlit_gradient": {
+      "whole_image_accuracy": 0.9517,
+      "pipeline": {
+        "detection_rate": 0.92,
+        "accuracy_on_detected": 0.9511,
+        "end_to_end_accuracy": 0.875
+      }
+    },
+    "colour_cast_warm": {
+      "whole_image_accuracy": 0.8933,
+      "pipeline": {
+        "detection_rate": 0.9417,
+        "accuracy_on_detected": 0.8973,
+        "end_to_end_accuracy": 0.845
+      }
+    },
+    "blur_sigma3": {
+      "whole_image_accuracy": 0.925,
+      "pipeline": {
+        "detection_rate": 0.8317,
+        "accuracy_on_detected": 0.9359,
+        "end_to_end_accuracy": 0.7783
+      }
+    },
+    "noise_sigma20": {
+      "whole_image_accuracy": 0.9317,
+      "pipeline": {
+        "detection_rate": 0.8583,
+        "accuracy_on_detected": 0.9437,
+        "end_to_end_accuracy": 0.81
+      }
+    },
+    "jpeg_quality15": {
+      "whole_image_accuracy": 0.9417,
+      "pipeline": {
+        "detection_rate": 0.9183,
+        "accuracy_on_detected": 0.9637,
+        "end_to_end_accuracy": 0.885
+      }
+    },
+    "low_resolution_40px": {
+      "whole_image_accuracy": 0.93,
+      "pipeline": {
+        "detection_rate": 0.8383,
+        "accuracy_on_detected": 0.9483,
+        "end_to_end_accuracy": 0.795
+      }
+    },
+    "rotation_pm15deg": {
+      "whole_image_accuracy": 0.9383,
+      "pipeline": {
+        "detection_rate": 0.9133,
+        "accuracy_on_detected": 0.9526,
+        "end_to_end_accuracy": 0.87
+      }
+    }
+  }
+}
